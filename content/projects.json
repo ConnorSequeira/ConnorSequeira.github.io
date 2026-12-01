@@ -225,8 +225,8 @@
     "context": "Relling Systems \u00b7 Work term",
     "stage": "Physical trials",
     "image": "honing-clean",
-    "alt": "Robot and stone slab, with the background cleaned and a vision outline added",
-    "caption": "Test-cell photograph retouched for presentation, including the obscured support. Edge labels follow the camera view. Original photo below.",
+    "alt": "Robot and stone slab with edge labels, a photographed groundsheet and the original blue support",
+    "caption": "Presentation photo with background cleanup and edge overlay. The obscured lower support is retouched; original camera image below.",
     "skills": [
       "Robot integration",
       "Computer vision",
