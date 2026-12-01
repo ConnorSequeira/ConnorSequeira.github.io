@@ -1,0 +1,190 @@
+[
+  {
+    "id": "ros2-object-tracker",
+    "name": "ROS2 Object Tracking System",
+    "date": "In Progress",
+    "sortDate": 2027,
+    "category": "Robotics Software",
+    "status": "In Progress",
+    "skills": [
+      "ROS2",
+      "Python",
+      "OpenCV",
+      "Robotics"
+    ],
+    "image": "",
+    "summary": "Camera-based object tracking project built to develop ROS2, Python, and robotics software skills.",
+    "problem": "I wanted a practical software project that connects my robotics background with real-time perception and ROS2 workflows.",
+    "built": "The first version is planned around separate ROS2 nodes for camera input, object detection, and tracking output. The project will start with OpenCV-based detection before expanding toward more advanced perception.",
+    "role": "I am responsible for software setup, ROS2 node structure, perception logic, testing, documentation, and final portfolio presentation.",
+    "results": "In progress. The goal is to create a clean, demo-ready robotics software project with GitHub documentation and a short video walkthrough."
+  },
+  {
+    "id": "arduino-sensor-system",
+    "name": "Arduino Smart Garage Door Opener",
+    "date": "2026",
+    "sortDate": 2026,
+    "category": "Embedded Systems",
+    "status": "Completed",
+    "skills": [
+      "Arduino",
+      "C++",
+      "Ultrasonic Sensor",
+      "LCD",
+      "Servo",
+      "LEDs",
+      "State Logic"
+    ],
+    "image": "images/door_closed.png",
+    "galleryImages": [
+      {
+        "src": "images/door_closed.png",
+        "label": "Door closed"
+      },
+      {
+        "src": "images/door_opening.png",
+        "label": "Door opening"
+      },
+      {
+        "src": "images/door_open.png",
+        "label": "Door open"
+      }
+    ],
+    "repoUrl": "https://github.com/ConnorSequeira/arduino-smart-garage-door-opener",
+    "summary": "Arduino-powered miniature garage door opener that detects a waiting car, moves through closed, opening, and open states, and shows live LCD and LED feedback.",
+    "problem": "I wanted to turn a beginner Arduino sensor circuit into a complete automation-style project that behaves like a real access system instead of just reading distance values.",
+    "built": "I built a small garage door prototype using an ultrasonic sensor to detect a car, a servo-controlled door to simulate opening and closing, a 16x2 LCD for live messages, and three status LEDs for closed, moving, and open states. The logic waits for a stable car detection, opens the door, gives the driver a green-enter state, then can return to closed after the vehicle clears.",
+    "role": "I designed the project concept, wired the Arduino circuit, programmed the state-based control logic, tuned the distance and timing thresholds, tested the LCD/LED/servo behavior, and created clean website images for the portfolio.",
+    "results": "Completed a working embedded systems prototype that demonstrates sensor input, timed decision logic, servo actuation, LCD feedback, and traffic-light style user guidance in a compact garage-door model."
+  },
+  {
+    "id": "handwritten-digit-recognition",
+    "name": "Handwritten Digit Recognition App",
+    "date": "2026",
+    "sortDate": 2026,
+    "category": "Machine Learning",
+    "status": "Completed",
+    "skills": [
+      "Python",
+      "PyTorch",
+      "CNN",
+      "Gradio",
+      "Computer Vision",
+      "MNIST"
+    ],
+    "image": "images/digit_app.png",
+    "repoUrl": "https://github.com/ConnorSequeira/handwritten-digit-recognition-pytorch",
+    "summary": "Interactive PyTorch app that classifies single handwritten digits from 0 to 9 using a CNN trained on the MNIST dataset.",
+    "problem": "I wanted to build a beginner-friendly machine learning project that went beyond training a common MNIST model by turning it into a usable app with real-time drawing input.",
+    "built": "I trained a convolutional neural network in PyTorch on MNIST, saved the trained model, and built a Gradio interface where users can draw a digit. The app preprocesses the drawing by converting it to grayscale, inverting it, cropping and centering the digit, resizing it to 28x28, and normalizing it before sending it into the model.",
+    "role": "I built the training pipeline, model architecture, saved-model loading flow, preprocessing pipeline, Gradio interface, and GitHub-ready project structure.",
+    "results": "Completed a working machine learning demo that predicts single handwritten digits and displays the model confidence scores along with the processed 28x28 image the model receives."
+  },
+  {
+    "id": "industrial-robot-cell-optimization",
+    "name": "Industrial Robot Cell Optimization",
+    "date": "2025",
+    "sortDate": 2025,
+    "category": "Automation",
+    "status": "Completed",
+    "skills": [
+      "Robot Programming",
+      "UR5e",
+      "FANUC CRX",
+      "Mech-Mind",
+      "3D Vision"
+    ],
+    "image": "images/industrial-robot-cell.png",
+    "summary": "Automation work involving robot logic, motion tuning, troubleshooting, and 3D vision integration in manufacturing cells.",
+    "problem": "Industrial robot cells need reliable motion, accurate pick/place behavior, and clear troubleshooting workflows to reduce downtime.",
+    "built": "I worked on robot program flow, TCP and pick/place adjustments, motion tuning, vision-system troubleshooting, and practical improvements around production robot cells.",
+    "role": "My role focused on diagnosing issues, improving logic flow, supporting robot programming changes, and helping connect operator feedback to technical fixes.",
+    "results": "Strengthened my ability to work with real automation systems, troubleshoot under production constraints, and communicate technical changes clearly."
+  },
+  {
+    "id": "gestura",
+    "name": "Gestura",
+    "date": "Planned",
+    "sortDate": 2027,
+    "category": "Robotics",
+    "status": "In Progress",
+    "skills": [
+      "C++",
+      "SolidWorks",
+      "Arduino",
+      "Sensors",
+      "3D Printing"
+    ],
+    "image": "",
+    "summary": "IMU-controlled drone concept that translates hand motion into intuitive flight commands.",
+    "problem": "Traditional drone controls can feel unintuitive for new users. Gestura explores body-mounted motion control as a more natural control interface.",
+    "built": "The project concept combines an IMU-based wearable controller, microcontroller logic, mechanical mounting, and drone command mapping.",
+    "role": "I will work on the concept, mechanical design direction, system planning, and prototype development roadmap.",
+    "results": "Planned. Future work includes prototype development, hardware testing, control refinement, and a working demo."
+  },
+  {
+    "id": "precisionmotion",
+    "name": "PrecisionMOTION",
+    "date": "2024",
+    "sortDate": 2024,
+    "category": "Robotics",
+    "status": "Completed",
+    "skills": [
+      "Python",
+      "C++",
+      "OpenCV",
+      "Embedded Systems",
+      "SolidWorks",
+      "3D Printing"
+    ],
+    "image": "images/precisionmotion.png",
+    "summary": "Functioning robotic hand replica that mimics user inputs.",
+    "problem": "The goal was to create a robotic hand system capable of translating user input into physical hand movement.",
+    "built": "The project combined mechanical design, sensor input, actuator control, prototyping, and software logic to produce a functioning robotic hand system.",
+    "role": "I contributed to mechanical design, prototyping, system integration, and control logic development.",
+    "results": "Built a working prototype that demonstrated real-time user input translated into robotic hand motion."
+  },
+  {
+    "id": "tron-haptics",
+    "name": "TRON Haptics",
+    "date": "2025",
+    "sortDate": 2025,
+    "category": "Wearable Technology",
+    "status": "Completed",
+    "skills": [
+      "C",
+      "Python",
+      "Embedded Systems",
+      "IMU",
+      "Motor Control",
+      "3D Printing"
+    ],
+    "image": "images/tron-haptics.png",
+    "summary": "Wearable glove concept that adjusts resistance to simulate touch sensations in VR.",
+    "problem": "Virtual reality often lacks realistic touch feedback. This project explored wearable resistance-based haptics for more immersive interaction.",
+    "built": "The glove concept combined IMU input, embedded control, mechanical resistance, and 3D-printed components.",
+    "role": "I contributed to design, prototyping, and hardware-software integration planning.",
+    "results": "Created a portfolio-ready wearable haptics concept with clear links between mechanical design, sensors, and embedded control."
+  },
+  {
+    "id": "autolathe",
+    "name": "AUTOlathe",
+    "date": "2023",
+    "sortDate": 2023,
+    "category": "Mechanical Design",
+    "status": "Completed",
+    "skills": [
+      "RobotC",
+      "SolidWorks",
+      "Sensors",
+      "Servos",
+      "Mechanical Design"
+    ],
+    "image": "images/autolathe.png",
+    "summary": "Model lathe designed to carve user-drawn profiles.",
+    "problem": "The goal was to create a small automated lathe system that could follow a user-defined profile.",
+    "built": "The project used mechanical design, sensor feedback, servos, and control logic to move tooling based on the intended profile.",
+    "role": "I contributed to mechanical design, control logic, prototyping, and system testing.",
+    "results": "Built a functional model demonstrating automated profile carving on a small-scale lathe concept."
+  }
+]

@@ -1,0 +1,414 @@
+[
+  {
+    "id": "vision-guided-honing",
+    "title": "Vision-guided robotic honing",
+    "short": "From camera calibration to real wet-sanding trials.",
+    "category": "Robotics",
+    "period": "Fall 2026",
+    "context": "Relling Systems \u00b7 Work term",
+    "stage": "Physical trials",
+    "image": "honing-clean",
+    "alt": "Robot and stone slab, with the background cleaned and a vision outline added",
+    "caption": "Test-cell photograph retouched for presentation. Edge labels restored from the camera screenshot. Original photo below.",
+    "skills": [
+      "Robot integration",
+      "Computer vision",
+      "Python",
+      "Toolpath simulation"
+    ],
+    "intro": "Bringing vision, tooling and robot motion together for a repeatable stone-edge finishing workflow.",
+    "challenge": "A finishing tool has to follow the actual edge of a slab, maintain a useful contact angle and respond predictably at the work surface. That connects camera calibration, geometry, tool integration and physical testing.",
+    "contributions": [
+      "Worked on camera calibration, dry runs and vision-based wet honing tests.",
+      "Integrated and tested the Mirka sander, including mounting and wiring.",
+      "Iterated on edge inspection, touch-based geometry correction, toolpath previews and the operator interface.",
+      "Developed simulation playback and diagnostic views to inspect motion and force behaviour."
+    ],
+    "result": "The test-cell prototype progressed to successful wet passes on both top and bottom edges. Force compliance and process tuning continued after those trials.",
+    "note": "The gallery includes the original camera view and an offline motion simulation. The simulation illustrates the motion sequence and does not show recorded force telemetry.",
+    "gallery": [
+      {
+        "image": "honing-original",
+        "alt": "Original camera photograph of robot and slab in the test cell",
+        "caption": "Original test-cell camera image."
+      },
+      {
+        "image": "honing-sim",
+        "alt": "Offline robot-honing simulation and simulated force graph",
+        "caption": "Offline motion demo. Force feedback shown here is simulated, not recorded telemetry."
+      },
+      {
+        "image": "vision",
+        "alt": "Camera-based slab scan and geometry inspection interface",
+        "caption": "Vision workflow: inspect the slab before planning a pass."
+      }
+    ],
+    "currentWork": true,
+    "displayPeriod": "Fall 2026"
+  },
+  {
+    "id": "robot-cell-fixturing",
+    "title": "Robot-cell design & fixturing",
+    "short": "Parametric CAD, pneumatic workholding and a cell designed around access.",
+    "category": "Mechanical",
+    "period": "Fall 2026",
+    "context": "Relling Systems \u00b7 Work term",
+    "stage": "CAD & prototypes",
+    "image": "cell-cad",
+    "alt": "Onshape assembly of a two-robot cell with extrusion frame, fixture bank and enclosure",
+    "caption": "Current Onshape cell assembly, captured directly from the CAD model.",
+    "skills": [
+      "Onshape",
+      "Parametric CAD",
+      "Pneumatics",
+      "3D printing"
+    ],
+    "intro": "Turning workholding constraints into editable fixtures and an integrated robot-cell layout.",
+    "challenge": "Robot placement, fixture access, enclosure geometry and mounting all compete for space. A useful layout needs to remain adjustable as parts and process requirements evolve.",
+    "contributions": [
+      "Iterated on pneumatic clamp geometry, printability and physical clamping tests.",
+      "Developed editable fixture and cell assemblies in Onshape.",
+      "Integrated a fixture bank, two robots, enclosure panels, part trays and an electrical-enclosure envelope.",
+      "Used layout controls and selected static interference checks to compare arrangements before fabrication."
+    ],
+    "result": "Produced an editable cell layout and multiple fixture revisions for prototyping and build planning. Robot joint limits and complete motion paths still needed verification before fabrication.",
+    "note": "CAD and prototype work. The assembled model does not imply that the complete dual-robot cell has been commissioned.",
+    "gallery": [
+      {
+        "image": "fixture-cad",
+        "alt": "Detailed CAD view of the pneumatic fixture and guided clamp mechanism",
+        "caption": "Workholding detail: guided clamp geometry and shaft clearance."
+      }
+    ],
+    "currentWork": true,
+    "displayPeriod": "Fall 2026"
+  },
+  {
+    "id": "precisionmotion",
+    "title": "PrecisionMOTION",
+    "short": "Functioning robotic hand replica that mimics user inputs.",
+    "category": "Robotics",
+    "period": "2024",
+    "sortDate": 2024,
+    "context": "Personal & student projects",
+    "stage": "Completed",
+    "image": "precisionmotion-clean",
+    "originalImage": "images/precisionmotion.png",
+    "alt": "Robotic hand, sensor glove and controller on a workbench",
+    "caption": "Robotic-hand prototype and sensor glove. Photograph retouched and reframed for presentation.",
+    "skills": [
+      "Python",
+      "C++",
+      "OpenCV",
+      "Embedded Systems",
+      "SolidWorks",
+      "3D Printing"
+    ],
+    "intro": "Functioning robotic hand replica that mimics user inputs.",
+    "challenge": "The goal was to create a robotic hand system capable of translating user input into physical hand movement.",
+    "built": "The project combined mechanical design, sensor input, actuator control, prototyping, and software logic to produce a functioning robotic hand system.",
+    "role": "I contributed to mechanical design, prototyping, system integration, and control logic development.",
+    "result": "Built a working prototype that demonstrated real-time user input translated into robotic hand motion.",
+    "repo": null,
+    "originalGallery": [],
+    "currentWork": false,
+    "displayPeriod": "2024"
+  },
+  {
+    "id": "industrial-robot-cell-optimization",
+    "title": "Industrial Robot Cell Optimization",
+    "short": "Automation work involving robot logic, motion tuning, troubleshooting, and 3D vision integration in manufacturing cells.",
+    "category": "Automation",
+    "period": "2025",
+    "sortDate": 2025,
+    "context": "Automation experience",
+    "stage": "Completed",
+    "image": "industrial-cell",
+    "originalImage": "images/industrial-robot-cell.png",
+    "alt": "Industrial Robot Cell Optimization original portfolio visual",
+    "caption": "Project visual from the original portfolio.",
+    "skills": [
+      "Robot Programming",
+      "UR5e",
+      "FANUC CRX",
+      "Mech-Mind",
+      "3D Vision"
+    ],
+    "intro": "Automation work involving robot logic, motion tuning, troubleshooting, and 3D vision integration in manufacturing cells.",
+    "challenge": "Industrial robot cells need reliable motion, accurate pick/place behavior, and clear troubleshooting workflows to reduce downtime.",
+    "built": "I worked on robot program flow, TCP and pick/place adjustments, motion tuning, vision-system troubleshooting, and practical improvements around production robot cells.",
+    "role": "My role focused on diagnosing issues, improving logic flow, supporting robot programming changes, and helping connect operator feedback to technical fixes.",
+    "result": "Strengthened my ability to work with real automation systems, troubleshoot under production constraints, and communicate technical changes clearly.",
+    "repo": null,
+    "originalGallery": [],
+    "currentWork": false,
+    "displayPeriod": "2025"
+  },
+  {
+    "id": "tron-haptics",
+    "title": "TRON Haptics",
+    "short": "Wearable glove concept that adjusts resistance to simulate touch sensations in VR.",
+    "category": "Wearable Technology",
+    "period": "2025",
+    "sortDate": 2025,
+    "context": "Personal & student projects",
+    "stage": "Completed",
+    "image": "tron-haptics",
+    "originalImage": "images/tron-haptics.png",
+    "alt": "TRON Haptics project",
+    "caption": "TRON Haptics",
+    "skills": [
+      "C",
+      "Python",
+      "Embedded Systems",
+      "IMU",
+      "Motor Control",
+      "3D Printing"
+    ],
+    "intro": "Wearable glove concept that adjusts resistance to simulate touch sensations in VR.",
+    "challenge": "Virtual reality often lacks realistic touch feedback. This project explored wearable resistance-based haptics for more immersive interaction.",
+    "built": "The glove concept combined IMU input, embedded control, mechanical resistance, and 3D-printed components.",
+    "role": "I contributed to design, prototyping, and hardware-software integration planning.",
+    "result": "Created a portfolio-ready wearable haptics concept with clear links between mechanical design, sensors, and embedded control.",
+    "repo": null,
+    "originalGallery": [],
+    "currentWork": false,
+    "displayPeriod": "2025"
+  },
+  {
+    "id": "bench-motor-controls",
+    "title": "Bench motor controls",
+    "short": "Firmware, a Python interface and a soldered board that spins a motor.",
+    "category": "Embedded",
+    "period": "Fall 2026",
+    "context": "Relling Systems \u00b7 Work term",
+    "stage": "Working prototype",
+    "image": "motor-breadboard",
+    "alt": "Physical stepper-driver modules and jumper wiring on a breadboard",
+    "caption": "Early motor-driver breadboard and wiring. The soldered board was a later bring-up step.",
+    "skills": [
+      "Arduino / C++",
+      "Python",
+      "Serial communication",
+      "Hardware bring-up"
+    ],
+    "intro": "A complete bench-control loop, from a desktop command to physical motor movement.",
+    "challenge": "Testing a motor should make its state obvious. The operator needs predictable jogging, relative moves, explicit enable and stop controls, and clear feedback from the controller.",
+    "contributions": [
+      "Developed a Python/Tkinter operator interface for USB serial motor control.",
+      "Implemented Arduino firmware for jogging, relative moves and explicit enable/stop states.",
+      "Added serial status reporting and a communication watchdog.",
+      "Soldered and brought up the driver board, then verified that the circuit spun the motor."
+    ],
+    "result": "A functional bench prototype spanning the operator GUI, firmware, driver hardware and motor. Both the interface and physical motor operation were demonstrated during the work term.",
+    "note": "Open-loop bench control. The software stop is not a safety-rated emergency stop.",
+    "gallery": [
+      {
+        "image": "pcb",
+        "alt": "Six-axis motor-driver PCB layout",
+        "caption": "Motor-driver PCB layout study."
+      },
+      {
+        "image": "physical-cell",
+        "alt": "Physical test-cell frame with pneumatic hardware, wiring and open control cabinets",
+        "caption": "The physical test environment: controls, pneumatics and mechanical integration."
+      }
+    ],
+    "currentWork": true,
+    "displayPeriod": "Fall 2026"
+  },
+  {
+    "id": "mobile-honing-layout",
+    "title": "Mobile honing layout study",
+    "short": "Exploring how a robot, camera and mobile base fit around a stone slab.",
+    "category": "Robotics",
+    "period": "Fall 2026",
+    "context": "Relling Systems \u00b7 Work term",
+    "stage": "Simulation study",
+    "image": "amr-layout",
+    "alt": "Three-dimensional simulation of a robot on a mobile base positioned around a stone slab",
+    "caption": "Schematic layout study showing work positions, equipment and reach envelopes.",
+    "skills": [
+      "Simulation",
+      "Cell layout",
+      "Robot reach",
+      "System integration"
+    ],
+    "intro": "A visual planning tool for comparing equipment arrangements before committing to hardware.",
+    "challenge": "A mobile sanding setup must carry the arm, tool, camera, controls and protected electronics, while placing the tool around a fixed workpiece. Reach alone does not establish whether the complete setup is workable.",
+    "contributions": [
+      "Developed an interactive layout study for robot placement and edge access.",
+      "Modelled camera positions, work stops and onboard equipment envelopes.",
+      "Compared candidate robot and mobile-base configurations against the application constraints."
+    ],
+    "result": "Created a simulation and visual basis for equipment evaluation and supplier discussions. It remains a planning study, rather than a validated mobile-robot deployment.",
+    "note": "Reach envelopes and simulated travel are planning aids. Physical stability, collision-free paths and process performance require separate validation.",
+    "currentWork": true,
+    "displayPeriod": "Fall 2026"
+  },
+  {
+    "id": "autolathe",
+    "title": "AUTOlathe",
+    "short": "Model lathe designed to carve user-drawn profiles.",
+    "category": "Mechanical Design",
+    "period": "2023",
+    "sortDate": 2023,
+    "context": "Personal & student projects",
+    "stage": "Completed",
+    "image": "autolathe",
+    "originalImage": "images/autolathe.png",
+    "alt": "AUTOlathe original portfolio visual",
+    "caption": "AUTOlathe \u2014 original portfolio visual.",
+    "skills": [
+      "RobotC",
+      "SolidWorks",
+      "Sensors",
+      "Servos",
+      "Mechanical Design"
+    ],
+    "intro": "Model lathe designed to carve user-drawn profiles.",
+    "challenge": "The goal was to create a small automated lathe system that could follow a user-defined profile.",
+    "built": "The project used mechanical design, sensor feedback, servos, and control logic to move tooling based on the intended profile.",
+    "role": "I contributed to mechanical design, control logic, prototyping, and system testing.",
+    "result": "Built a functional model demonstrating automated profile carving on a small-scale lathe concept.",
+    "repo": null,
+    "originalGallery": [],
+    "currentWork": false,
+    "displayPeriod": "2023"
+  },
+  {
+    "id": "handwritten-digit-recognition",
+    "title": "Handwritten Digit Recognition App",
+    "short": "Interactive PyTorch app that classifies single handwritten digits from 0 to 9 using a CNN trained on the MNIST dataset.",
+    "category": "Machine Learning",
+    "period": "2026",
+    "sortDate": 2026,
+    "context": "Personal & student projects",
+    "stage": "Completed",
+    "image": "digit-app",
+    "originalImage": "images/digit_app.png",
+    "alt": "Handwritten Digit Recognition App project",
+    "caption": "Handwritten Digit Recognition App",
+    "skills": [
+      "Python",
+      "PyTorch",
+      "CNN",
+      "Gradio",
+      "Computer Vision",
+      "MNIST"
+    ],
+    "intro": "Interactive PyTorch app that classifies single handwritten digits from 0 to 9 using a CNN trained on the MNIST dataset.",
+    "challenge": "I wanted to build a beginner-friendly machine learning project that went beyond training a common MNIST model by turning it into a usable app with real-time drawing input.",
+    "built": "I trained a convolutional neural network in PyTorch on MNIST, saved the trained model, and built a Gradio interface where users can draw a digit. The app preprocesses the drawing by converting it to grayscale, inverting it, cropping and centering the digit, resizing it to 28x28, and normalizing it before sending it into the model.",
+    "role": "I built the training pipeline, model architecture, saved-model loading flow, preprocessing pipeline, Gradio interface, and GitHub-ready project structure.",
+    "result": "Completed a working machine learning demo that predicts single handwritten digits and displays the model confidence scores along with the processed 28x28 image the model receives.",
+    "repo": "https://github.com/ConnorSequeira/handwritten-digit-recognition-pytorch",
+    "originalGallery": [],
+    "currentWork": false,
+    "displayPeriod": "2026"
+  },
+  {
+    "id": "arduino-sensor-system",
+    "title": "Arduino Smart Garage Door Opener",
+    "short": "Arduino-powered miniature garage door opener that detects a waiting car, moves through closed, opening, and open states, and shows live LCD and LED feedback.",
+    "category": "Embedded Systems",
+    "period": "2026",
+    "sortDate": 2026,
+    "context": "Personal & student projects",
+    "stage": "Completed",
+    "image": "garage-closed",
+    "originalImage": "images/door_closed.png",
+    "alt": "Arduino Smart Garage Door Opener original portfolio visual",
+    "caption": "Arduino Smart Garage Door Opener \u2014 original portfolio visual.",
+    "skills": [
+      "Arduino",
+      "C++",
+      "Ultrasonic Sensor",
+      "LCD",
+      "Servo",
+      "LEDs",
+      "State Logic"
+    ],
+    "intro": "Arduino-powered miniature garage door opener that detects a waiting car, moves through closed, opening, and open states, and shows live LCD and LED feedback.",
+    "challenge": "I wanted to turn a beginner Arduino sensor circuit into a complete automation-style project that behaves like a real access system instead of just reading distance values.",
+    "built": "I built a small garage door prototype using an ultrasonic sensor to detect a car, a servo-controlled door to simulate opening and closing, a 16x2 LCD for live messages, and three status LEDs for closed, moving, and open states. The logic waits for a stable car detection, opens the door, gives the driver a green-enter state, then can return to closed after the vehicle clears.",
+    "role": "I designed the project concept, wired the Arduino circuit, programmed the state-based control logic, tuned the distance and timing thresholds, tested the LCD/LED/servo behavior, and created clean website images for the portfolio.",
+    "result": "Completed a working embedded systems prototype that demonstrates sensor input, timed decision logic, servo actuation, LCD feedback, and traffic-light style user guidance in a compact garage-door model.",
+    "repo": "https://github.com/ConnorSequeira/arduino-smart-garage-door-opener",
+    "originalGallery": [
+      {
+        "src": "images/door_closed.png",
+        "label": "Door closed"
+      },
+      {
+        "src": "images/door_opening.png",
+        "label": "Door opening"
+      },
+      {
+        "src": "images/door_open.png",
+        "label": "Door open"
+      }
+    ],
+    "currentWork": false,
+    "displayPeriod": "2026"
+  },
+  {
+    "id": "ros2-object-tracker",
+    "title": "ROS2 Object Tracking System",
+    "short": "Camera-based object tracking project built to develop ROS2, Python, and robotics software skills.",
+    "category": "Robotics Software",
+    "period": "In Progress",
+    "sortDate": 2027,
+    "context": "Personal & student projects",
+    "stage": "In Progress",
+    "image": null,
+    "originalImage": null,
+    "alt": "ROS2 Object Tracking System project",
+    "caption": "ROS2 Object Tracking System",
+    "skills": [
+      "ROS2",
+      "Python",
+      "OpenCV",
+      "Robotics"
+    ],
+    "intro": "Camera-based object tracking project built to develop ROS2, Python, and robotics software skills.",
+    "challenge": "I wanted a practical software project that connects my robotics background with real-time perception and ROS2 workflows.",
+    "built": "The first version is planned around separate ROS2 nodes for camera input, object detection, and tracking output. The project will start with OpenCV-based detection before expanding toward more advanced perception.",
+    "role": "I am responsible for software setup, ROS2 node structure, perception logic, testing, documentation, and final portfolio presentation.",
+    "result": "In progress. The goal is to create a clean, demo-ready robotics software project with GitHub documentation and a short video walkthrough.",
+    "repo": null,
+    "originalGallery": [],
+    "currentWork": false,
+    "displayPeriod": "2027 \u00b7 In progress"
+  },
+  {
+    "id": "gestura",
+    "title": "Gestura",
+    "short": "IMU-controlled drone concept that translates hand motion into intuitive flight commands.",
+    "category": "Robotics",
+    "period": "Planned",
+    "sortDate": 2027,
+    "context": "Personal & student projects",
+    "stage": "In Progress",
+    "image": null,
+    "originalImage": null,
+    "alt": "Gestura project",
+    "caption": "Gestura",
+    "skills": [
+      "C++",
+      "SolidWorks",
+      "Arduino",
+      "Sensors",
+      "3D Printing"
+    ],
+    "intro": "IMU-controlled drone concept that translates hand motion into intuitive flight commands.",
+    "challenge": "Traditional drone controls can feel unintuitive for new users. Gestura explores body-mounted motion control as a more natural control interface.",
+    "built": "The project concept combines an IMU-based wearable controller, microcontroller logic, mechanical mounting, and drone command mapping.",
+    "role": "I will work on the concept, mechanical design direction, system planning, and prototype development roadmap.",
+    "result": "Planned. Future work includes prototype development, hardware testing, control refinement, and a working demo.",
+    "repo": null,
+    "originalGallery": [],
+    "currentWork": false,
+    "displayPeriod": "2027 \u00b7 Planned"
+  }
+]
