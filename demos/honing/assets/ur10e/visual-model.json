@@ -1,0 +1,424 @@
+{
+  "robot": "UR10e",
+  "source_revision": "0eb1a861f7772fceb38510d90fa2f98ec668070c",
+  "source": "https://github.com/UniversalRobots/Universal_Robots_ROS2_Description",
+  "units": "metres",
+  "base": {
+    "mesh": "base.visual.bin",
+    "parts": [
+      {
+        "name": "JointGrey-material",
+        "byte_offset": 0,
+        "vertices": 8001,
+        "color": [
+          0.2784314,
+          0.2784314,
+          0.2784314
+        ]
+      },
+      {
+        "name": "Black-material",
+        "byte_offset": 192024,
+        "vertices": 7005,
+        "color": [
+          0.03310248,
+          0.03310248,
+          0.03310248
+        ]
+      }
+    ],
+    "name": "base",
+    "mesh_pose": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      3.141592653589793
+    ]
+  },
+  "links": [
+    {
+      "mesh": "shoulder.visual.bin",
+      "parts": [
+        {
+          "name": "JointGrey-material",
+          "byte_offset": 0,
+          "vertices": 43092,
+          "color": [
+            0.2784314,
+            0.2784314,
+            0.2784314
+          ]
+        },
+        {
+          "name": "Black-material",
+          "byte_offset": 1034208,
+          "vertices": 6693,
+          "color": [
+            0.03310248,
+            0.03310248,
+            0.03310248
+          ]
+        },
+        {
+          "name": "URBlue-material",
+          "byte_offset": 1194840,
+          "vertices": 40494,
+          "color": [
+            0.4901961,
+            0.6784314,
+            0.8
+          ]
+        }
+      ],
+      "name": "shoulder",
+      "mesh_pose": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        3.141592653589793
+      ],
+      "origin": [
+        0,
+        0,
+        0.1807,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "mesh": "upperarm.visual.bin",
+      "parts": [
+        {
+          "name": "LinkGrey-material",
+          "byte_offset": 0,
+          "vertices": 1554,
+          "color": [
+            0.8203922,
+            0.8203922,
+            0.8203922
+          ]
+        },
+        {
+          "name": "URBlue-material",
+          "byte_offset": 37296,
+          "vertices": 32691,
+          "color": [
+            0.4901961,
+            0.6784314,
+            0.8
+          ]
+        },
+        {
+          "name": "URBlue-material",
+          "byte_offset": 821880,
+          "vertices": 31752,
+          "color": [
+            0.4901961,
+            0.6784314,
+            0.8
+          ]
+        },
+        {
+          "name": "JointGrey-material",
+          "byte_offset": 1583928,
+          "vertices": 14379,
+          "color": [
+            0.2784314,
+            0.2784314,
+            0.2784314
+          ]
+        },
+        {
+          "name": "Black-material",
+          "byte_offset": 1929024,
+          "vertices": 3576,
+          "color": [
+            0.03310248,
+            0.03310248,
+            0.03310248
+          ]
+        },
+        {
+          "name": "JointGrey-material",
+          "byte_offset": 2014848,
+          "vertices": 31473,
+          "color": [
+            0.2784314,
+            0.2784314,
+            0.2784314
+          ]
+        },
+        {
+          "name": "Black-material",
+          "byte_offset": 2770200,
+          "vertices": 3876,
+          "color": [
+            0.03310248,
+            0.03310248,
+            0.03310248
+          ]
+        },
+        {
+          "name": "Black-material",
+          "byte_offset": 2863224,
+          "vertices": 4128,
+          "color": [
+            0.03310248,
+            0.03310248,
+            0.03310248
+          ]
+        }
+      ],
+      "name": "upperarm",
+      "mesh_pose": [
+        0.0,
+        0.0,
+        0.1762,
+        1.2091995761561452,
+        -1.209199576156145,
+        -1.2091995761561452
+      ],
+      "origin": [
+        0,
+        0,
+        0,
+        1.5707963267948963,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "mesh": "forearm.visual.bin",
+      "parts": [
+        {
+          "name": "LinkGrey-material",
+          "byte_offset": 0,
+          "vertices": 1377,
+          "color": [
+            0.8203922,
+            0.8203922,
+            0.8203922
+          ]
+        },
+        {
+          "name": "JointGrey-material",
+          "byte_offset": 33048,
+          "vertices": 1476,
+          "color": [
+            0.2784314,
+            0.2784314,
+            0.2784314
+          ]
+        },
+        {
+          "name": "Black-material",
+          "byte_offset": 68472,
+          "vertices": 3828,
+          "color": [
+            0.03310248,
+            0.03310248,
+            0.03310248
+          ]
+        },
+        {
+          "name": "URBlue-material",
+          "byte_offset": 160344,
+          "vertices": 35061,
+          "color": [
+            0.4901961,
+            0.6784314,
+            0.8
+          ]
+        },
+        {
+          "name": "JointGrey-material",
+          "byte_offset": 1001808,
+          "vertices": 2106,
+          "color": [
+            0.2784314,
+            0.2784314,
+            0.2784314
+          ]
+        },
+        {
+          "name": "Black-material",
+          "byte_offset": 1052352,
+          "vertices": 3624,
+          "color": [
+            0.03310248,
+            0.03310248,
+            0.03310248
+          ]
+        },
+        {
+          "name": "Black-material",
+          "byte_offset": 1139328,
+          "vertices": 6315,
+          "color": [
+            0.03310248,
+            0.03310248,
+            0.03310248
+          ]
+        }
+      ],
+      "name": "forearm",
+      "mesh_pose": [
+        0.0,
+        0.0,
+        0.0393,
+        1.2091995761561452,
+        -1.209199576156145,
+        -1.2091995761561452
+      ],
+      "origin": [
+        -0.6127,
+        0,
+        0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "mesh": "wrist1.visual.bin",
+      "parts": [
+        {
+          "name": "JointGrey-material",
+          "byte_offset": 0,
+          "vertices": 2964,
+          "color": [
+            0.2784314,
+            0.2784314,
+            0.2784314
+          ]
+        },
+        {
+          "name": "URBlue-material",
+          "byte_offset": 71136,
+          "vertices": 38361,
+          "color": [
+            0.4901961,
+            0.6784314,
+            0.8
+          ]
+        },
+        {
+          "name": "Black-material",
+          "byte_offset": 991800,
+          "vertices": 6834,
+          "color": [
+            0.03310248,
+            0.03310248,
+            0.03310248
+          ]
+        }
+      ],
+      "name": "wrist1",
+      "mesh_pose": [
+        0.0,
+        0.0,
+        -0.135,
+        1.5707963267948963,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        -0.57155,
+        0,
+        0.17415,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "mesh": "wrist2.visual.bin",
+      "parts": [
+        {
+          "name": "JointGrey-material",
+          "byte_offset": 0,
+          "vertices": 3330,
+          "color": [
+            0.2784314,
+            0.2784314,
+            0.2784314
+          ]
+        },
+        {
+          "name": "URBlue-material",
+          "byte_offset": 79920,
+          "vertices": 41472,
+          "color": [
+            0.4901961,
+            0.6784314,
+            0.8
+          ]
+        },
+        {
+          "name": "Black-material",
+          "byte_offset": 1075248,
+          "vertices": 10467,
+          "color": [
+            0.03310248,
+            0.03310248,
+            0.03310248
+          ]
+        }
+      ],
+      "name": "wrist2",
+      "mesh_pose": [
+        0.0,
+        0.0,
+        -0.12,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0,
+        -0.11985,
+        0,
+        1.5707963267948963,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "mesh": "wrist3.visual.bin",
+      "parts": [
+        {
+          "name": "LinkGrey-material",
+          "byte_offset": 0,
+          "vertices": 2934,
+          "color": [
+            0.8203922,
+            0.8203922,
+            0.8203922
+          ]
+        }
+      ],
+      "name": "wrist3",
+      "mesh_pose": [
+        0.0,
+        -0.0005,
+        -0.1168,
+        1.5707963267948963,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        0,
+        0.11655,
+        0,
+        -1.5707963267948968,
+        1.9236706937217898e-16,
+        2.0682099804172084e-32
+      ]
+    }
+  ]
+}

@@ -326,16 +326,16 @@
     "name": "honing-clean",
     "variants": [
       {
-        "file": "honing-clean-640.webp",
+        "file": "honing-lower-rail-640.webp",
         "width": 640,
         "height": 427,
-        "bytes": 41526
+        "bytes": 52226
       },
       {
-        "file": "honing-clean-1280.webp",
+        "file": "honing-lower-rail-1280.webp",
         "width": 1280,
         "height": 853,
-        "bytes": 139954
+        "bytes": 158002
       }
     ]
   },
@@ -370,6 +370,295 @@
         "width": 1280,
         "height": 960,
         "bytes": 203628
+      }
+    ]
+  },
+  {
+    "name": "bin-picking",
+    "variants": [
+      {
+        "file": "bin-picking-640.webp",
+        "width": 640,
+        "height": 480,
+        "bytes": 59318
+      },
+      {
+        "file": "bin-picking-1280.webp",
+        "width": 1280,
+        "height": 960,
+        "bytes": 163898
+      }
+    ]
+  },
+  {
+    "name": "bin-detection",
+    "variants": [
+      {
+        "file": "bin-detection-640.webp",
+        "width": 640,
+        "height": 420,
+        "bytes": 55444
+      },
+      {
+        "file": "bin-detection-1280.webp",
+        "width": 1280,
+        "height": 839,
+        "bytes": 163694
+      }
+    ]
+  },
+  {
+    "name": "bin-cell",
+    "variants": [
+      {
+        "file": "bin-cell-640.webp",
+        "width": 640,
+        "height": 470,
+        "bytes": 48482
+      },
+      {
+        "file": "bin-cell-1280.webp",
+        "width": 1280,
+        "height": 939,
+        "bytes": 117510
+      }
+    ]
+  },
+  {
+    "name": "inspection-workflow",
+    "variants": [
+      {
+        "file": "inspection-workflow-640.webp",
+        "width": 640,
+        "height": 414,
+        "bytes": 11890
+      },
+      {
+        "file": "inspection-workflow-1280.webp",
+        "width": 1280,
+        "height": 828,
+        "bytes": 34292
+      }
+    ]
+  },
+  {
+    "name": "gripper-fea",
+    "variants": [
+      {
+        "file": "gripper-fea-640.webp",
+        "width": 640,
+        "height": 360,
+        "bytes": 9390
+      },
+      {
+        "file": "gripper-fea-1280.webp",
+        "width": 1280,
+        "height": 720,
+        "bytes": 22456
+      }
+    ]
+  },
+  {
+    "name": "gripper-iterations",
+    "variants": [
+      {
+        "file": "gripper-iterations-640.webp",
+        "width": 640,
+        "height": 360,
+        "bytes": 19630
+      },
+      {
+        "file": "gripper-iterations-1280.webp",
+        "width": 1280,
+        "height": 720,
+        "bytes": 49170
+      }
+    ]
+  },
+  {
+    "name": "printer-installation",
+    "variants": [
+      {
+        "file": "printer-installation-640.webp",
+        "width": 640,
+        "height": 480,
+        "bytes": 49066
+      },
+      {
+        "file": "printer-installation-1280.webp",
+        "width": 1280,
+        "height": 960,
+        "bytes": 149324
+      }
+    ]
+  },
+  {
+    "name": "printer-visibility",
+    "variants": [
+      {
+        "file": "printer-visibility-640.webp",
+        "width": 640,
+        "height": 480,
+        "bytes": 28242
+      },
+      {
+        "file": "printer-visibility-1280.webp",
+        "width": 1280,
+        "height": 960,
+        "bytes": 69066
+      }
+    ]
+  },
+  {
+    "name": "printer-sketch",
+    "variants": [
+      {
+        "file": "printer-sketch-640.webp",
+        "width": 640,
+        "height": 324,
+        "bytes": 5966
+      },
+      {
+        "file": "printer-sketch-1280.webp",
+        "width": 1280,
+        "height": 647,
+        "bytes": 20148
+      }
+    ]
+  },
+  {
+    "name": "lathe-prototype",
+    "variants": [
+      {
+        "file": "lathe-prototype-640.webp",
+        "width": 640,
+        "height": 480,
+        "bytes": 35282
+      },
+      {
+        "file": "lathe-prototype-1280.webp",
+        "width": 1280,
+        "height": 960,
+        "bytes": 98450
+      }
+    ]
+  },
+  {
+    "name": "lathe-sketch",
+    "variants": [
+      {
+        "file": "lathe-sketch-640.webp",
+        "width": 640,
+        "height": 360,
+        "bytes": 9950
+      },
+      {
+        "file": "lathe-sketch-1280.webp",
+        "width": 1280,
+        "height": 720,
+        "bytes": 25520
+      }
+    ]
+  },
+  {
+    "name": "haptic-hardware",
+    "variants": [
+      {
+        "file": "haptic-hardware-640.webp",
+        "width": 640,
+        "height": 360,
+        "bytes": 11224
+      },
+      {
+        "file": "haptic-hardware-1280.webp",
+        "width": 1280,
+        "height": 720,
+        "bytes": 35082
+      }
+    ]
+  },
+  {
+    "name": "honing-operator",
+    "variants": [
+      {
+        "file": "honing-operator-640.webp",
+        "width": 640,
+        "height": 607,
+        "bytes": 23940
+      },
+      {
+        "file": "honing-operator-1280.webp",
+        "width": 1265,
+        "height": 1199,
+        "bytes": 64632
+      }
+    ]
+  },
+  {
+    "name": "bin-picking-run-poster",
+    "variants": [
+      {
+        "file": "bin-picking-run-poster-640.webp",
+        "width": 640,
+        "height": 360,
+        "bytes": 7448
+      },
+      {
+        "file": "bin-picking-run-poster-1280.webp",
+        "width": 1280,
+        "height": 720,
+        "bytes": 14798
+      }
+    ]
+  },
+  {
+    "name": "inspection-cad-poster",
+    "variants": [
+      {
+        "file": "inspection-cad-poster-640.webp",
+        "width": 640,
+        "height": 360,
+        "bytes": 19602
+      },
+      {
+        "file": "inspection-cad-poster-1280.webp",
+        "width": 1280,
+        "height": 720,
+        "bytes": 50658
+      }
+    ]
+  },
+  {
+    "name": "lathe-run-poster",
+    "variants": [
+      {
+        "file": "lathe-run-poster-640.webp",
+        "width": 640,
+        "height": 360,
+        "bytes": 6440
+      },
+      {
+        "file": "lathe-run-poster-1280.webp",
+        "width": 1280,
+        "height": 720,
+        "bytes": 12628
+      }
+    ]
+  },
+  {
+    "name": "haptic-tracking-poster",
+    "variants": [
+      {
+        "file": "haptic-tracking-poster-640.webp",
+        "width": 640,
+        "height": 362,
+        "bytes": 38010
+      },
+      {
+        "file": "haptic-tracking-poster-1280.webp",
+        "width": 848,
+        "height": 480,
+        "bytes": 99040
       }
     ]
   }

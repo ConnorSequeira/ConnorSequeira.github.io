@@ -1,0 +1,10 @@
+{
+  "base_mm": [
+    0,
+    -700,
+    50
+  ],
+  "yaw_deg": 90,
+  "observed_side": "D / H",
+  "source": "Both live ZED eyes, 2026-11-06: physical UR10 is left of the slab, beside long edge D. Distance and yaw remain illustrative until camera/robot calibration."
+}

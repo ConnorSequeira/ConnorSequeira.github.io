@@ -1,0 +1,172 @@
+{
+  "name": "Mirka AIROS 350CV",
+  "nominal_pad_diameter_mm": 77,
+  "body_height_mm": 113,
+  "housing_width_mm": 74,
+  "vacuum_port_diameter_mm": 27,
+  "tcp_length_mm": 125,
+  "installed_pad_diameter_mm": 76.2,
+  "mount_yaw_deg": 180,
+  "mount_reference": "Operator confirmed Mirka assembly clocked 180 degrees about flange Z on 2026-11-11; TCP and pad axis unchanged.",
+  "collision_boxes_frame": "tool_body_before_mount_yaw",
+  "representation": "Integral sander top plate with connected rear connector tab, central mounting boss, housing and hoses. Photo-based geometry, not manufacturer CAD. Installed 180-degree clocking, TCP and pad unchanged.",
+  "collision_boxes_mm": [
+    {
+      "center": [
+        0,
+        0,
+        8.5
+      ],
+      "half": [
+        50,
+        50,
+        8.5
+      ],
+      "name": "integral upper mounting plate"
+    },
+    {
+      "center": [
+        0,
+        0,
+        14.5
+      ],
+      "half": [
+        50,
+        50,
+        2.5
+      ],
+      "name": "upper plate circular rim"
+    },
+    {
+      "center": [
+        0,
+        0,
+        28
+      ],
+      "half": [
+        33,
+        33,
+        11
+      ],
+      "name": "upper housing"
+    },
+    {
+      "center": [
+        0,
+        0,
+        64
+      ],
+      "half": [
+        31,
+        31,
+        25
+      ],
+      "name": "motor housing"
+    },
+    {
+      "center": [
+        0,
+        0,
+        100.5
+      ],
+      "half": [
+        37,
+        37,
+        11.5
+      ],
+      "name": "lower housing"
+    },
+    {
+      "center": [
+        0,
+        -73.5,
+        14.5
+      ],
+      "half": [
+        28,
+        36.5,
+        2.5
+      ],
+      "name": "integral upper plate connector tab"
+    },
+    {
+      "center": [
+        0,
+        -59,
+        26
+      ],
+      "half": [
+        14.5,
+        14.5,
+        37
+      ],
+      "name": "vacuum connection"
+    },
+    {
+      "center": [
+        0,
+        -48,
+        70
+      ],
+      "half": [
+        14,
+        17,
+        20
+      ],
+      "name": "vacuum elbow"
+    },
+    {
+      "center": [
+        0,
+        -34,
+        94
+      ],
+      "half": [
+        14,
+        18,
+        12
+      ],
+      "name": "vacuum neck"
+    },
+    {
+      "center": [
+        21,
+        -60,
+        29.5
+      ],
+      "half": [
+        10,
+        24,
+        31.5
+      ],
+      "name": "upper plate electrical connector and lead"
+    }
+  ],
+  "upper_plate": {
+    "radius_mm": 50,
+    "z_mm": 12,
+    "thickness_mm": 5,
+    "tab_width_mm": 56,
+    "tab_reach_mm": 110,
+    "corner_radius_mm": 6,
+    "connector_xy_mm": [
+      18,
+      -77
+    ],
+    "source": "https://www.mirka.com/en/know-how/solutions/industrial-automation-robotic-polishing-sanding-and-grinding/universal-robots-kit/",
+    "dimension_status": "Width and axial placement are photo-based estimates. Tab reach fitted to the operator-reported stationary tool/upper-arm contact on 2026-11-11: nominal visual mesh first contact at 109.913 mm, rounded to 110 mm. This is a one-pose contact fit, not manufacturer CAD or an independently measured dimension.",
+    "contact_fit": {
+      "link": "upperarm",
+      "visual_first_contact_reach_mm": 109.91346224842829,
+      "source": "operator-reported contact pose; camera/robot TCP unchanged"
+    }
+  },
+  "catalog_adapter_reference": {
+    "part_number": "MIA6560111",
+    "diameter_mm": 100,
+    "envelope_height_mm": 17,
+    "dimension_source": "https://www.mirka.com/en-us/p/Adapter-flange/",
+    "dimension_status": "Mirka publishes length/width 100 mm. Axial envelope remains approximate; manufacturer CAD not publicly downloadable. TCP remains the installed 125 mm.",
+    "installed_part_identification": "Superseded: the operator identified the protruding part as the integral sander top plate, not this separate catalog adapter. This entry is source history only; it does not generate an additional adapter."
+  }
+}
