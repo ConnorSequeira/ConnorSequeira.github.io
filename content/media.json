@@ -326,16 +326,16 @@
     "name": "honing-clean",
     "variants": [
       {
-        "file": "honing-lower-rail-640.webp",
+        "file": "honing-supported-640.webp",
         "width": 640,
-        "height": 427,
-        "bytes": 52226
+        "height": 360,
+        "bytes": 46008
       },
       {
-        "file": "honing-lower-rail-1280.webp",
+        "file": "honing-supported-1280.webp",
         "width": 1280,
-        "height": 853,
-        "bytes": 158002
+        "height": 720,
+        "bytes": 140654
       }
     ]
   },

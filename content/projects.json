@@ -226,7 +226,7 @@
     "stage": "Physical trials",
     "image": "honing-clean",
     "alt": "Robot and stone slab, with the background cleaned and a vision outline added",
-    "caption": "Test-cell photograph retouched for presentation. Edge labels restored from the camera screenshot. Original photo below.",
+    "caption": "Test-cell photograph retouched for presentation, including the obscured support. Edge labels follow the camera view. Original photo below.",
     "skills": [
       "Robot integration",
       "Computer vision",
