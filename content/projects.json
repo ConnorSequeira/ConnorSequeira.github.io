@@ -1,0 +1,890 @@
+[
+  {
+    "id": "3d-vision-pick-place",
+    "title": "3D vision pick & place",
+    "short": "UR5e bin picking and machine loading, with cycle time reduced from 21.3 s to 6.7 s.",
+    "category": "Robotics",
+    "period": "2024–2026",
+    "displayPeriod": "2024–2026 work terms",
+    "sortDate": 2025,
+    "context": "A. Berger Precision · Co-op",
+    "stage": "Industry project",
+    "image": "bin-picking",
+    "alt": "Actual UR5e cell, robot pendant and Mech-Mind bin-detection display.",
+    "caption": "Actual UR5e cell, robot pendant and Mech-Mind bin-detection display.",
+    "skills": [
+      "UR5e",
+      "Mech-Mind",
+      "Robot programming",
+      "3D vision",
+      "Machine integration"
+    ],
+    "intro": "UR5e bin picking and machine loading, with cycle time reduced from 21.3 s to 6.7 s.",
+    "challenge": "Randomly oriented parts had to be identified, picked and handed off to the machine reliably. Robot motion, camera processing, a pneumatic pusher and machine signals all contributed to the cycle.",
+    "contributions": [
+      "Reworked robot motion and sequencing to reduce time between picks and machine loading.",
+      "Synchronized the camera workflow, pneumatic pusher and machine handshakes.",
+      "Used labelled images and Mech-DLK model iterations to address recognition under variable lighting.",
+      "Prepared operator manuals and troubleshooting guidance."
+    ],
+    "result": "Reduced the reported UR5e cycle from 21.3 s to 6.7 s. The original project record also reports recognition confidence improving from 60% to 90% after vision-model work.",
+    "currentWork": false,
+    "impact": "21.3 s → 6.7 s cycle time",
+    "skillUse": [
+      {
+        "skill": "Robot programming",
+        "application": "Adjusted UR5e paths, program flow and action sequencing around machine-loading constraints."
+      },
+      {
+        "skill": "3D vision",
+        "application": "Connected Mech-Mind part detection to the pick workflow and debugged inconsistent recognition."
+      },
+      {
+        "skill": "Model training",
+        "application": "Labelled images and iterated Mech-DLK detection to handle lighting and part appearance."
+      },
+      {
+        "skill": "Integration & documentation",
+        "application": "Coordinated camera, pneumatics and machine signals; wrote guidance for operators."
+      }
+    ],
+    "chapters": [
+      {
+        "title": "Reduce the waiting between operations",
+        "text": "The useful optimization was in the complete sequence: how the robot approached the bin, how the vision result was consumed, and when the loading equipment was ready. Motion and handshaking changes reduced the reported cycle by 14.6 seconds."
+      },
+      {
+        "title": "Give the robot a more useful vision result",
+        "text": "Lighting and part overlap caused recognition problems. I worked with image labels and Mech-DLK model iterations, combining 2D recognition with the camera’s 3D data. The 60% → 90% figure in the original record is recognition confidence, not a separately measured accuracy score.",
+        "image": "bin-detection",
+        "caption": "Actual detection overlay from the cell monitor.",
+        "alt": "Actual detection overlay from the cell monitor."
+      }
+    ],
+    "video": {
+      "file": "bin-picking-run.mp4",
+      "poster": "bin-picking-run-poster",
+      "caption": "Original recording of the physical bin-picking cell and detection monitor.",
+      "title": "Watch the cell run"
+    },
+    "legacy": "3DVIS",
+    "related": [
+      "industrial-robot-cell-optimization",
+      "ai-vision-inspection"
+    ]
+  },
+  {
+    "id": "robot-cell-fixturing",
+    "title": "Robotic deburring cell & workholding",
+    "short": "A two-robot cell taken from first CAD to a running process: frame, self-centering fixtures, pneumatics, wiring, the safety circuit and the control panel.",
+    "category": "Mechanical",
+    "stage": "Working build",
+    "thumb": "concept-deburring-thumb",
+    "image": "concept-deburring",
+    "alt": "Concept render of robotic deburring: a collaborative robot on an aluminium-extrusion bench runs a compliant deburring spindle along the top edge of a machined block held in a pneumatic vise",
+    "caption": "Concept render of robotic deburring: a compliant spindle follows the part edge while a pneumatic vise holds the part. Modelled from scratch with generic geometry.",
+    "skills": [
+      "Onshape",
+      "Fusion 360",
+      "Fixture design",
+      "FEA",
+      "3D printing",
+      "Pneumatics",
+      "PCB design",
+      "Robot simulation",
+      "Industrial wiring",
+      "EtherNet/IP I/O",
+      "Machine safety",
+      "UL 508A"
+    ],
+    "intro": "I took a two-robot cell from first CAD to a running process: designing the extrusion frame, fixtures and end-of-arm tooling, building the pneumatics, and wiring the cell from the ground up, including the safety circuit and control panel.",
+    "challenge": "Every part has to land in the same place, every time, and stay put while a tool works on it. Around that, the frame, robots, air, I/O, safety devices and panel all have to keep fitting together as the design changes, and the panel has to be ready for certification.",
+    "contributions": [
+      "Designed and iterated fixtures in Fusion 360 and Onshape, then 3D-printed and bench-tested each revision.",
+      "Co-designed a self-centering pneumatic clamp that replaced a motorized design and its custom electronics.",
+      "Designed a stepper-driver PCB in KiCad for an early motorized fixture, then soldered, wired and tested it.",
+      "Built a parametric two-robot layout in Onshape for reach and interference checks, simulated the cell in NVIDIA Isaac Sim and Gemini, then built the aluminum-extrusion frame.",
+      "Sized cylinders, valves and regulators, plumbed the pneumatics, and wired the cell from the ground up: robot and sensor I/O, remote I/O, cabinet power and valves.",
+      "Designed and wired a machine-safety circuit with a dual-channel safety relay and a safety laser scanner.",
+      "Worked with an outside panel shop through as-built tracing and a UL 508A readiness review, and reworked the panel design to address the findings."
+    ],
+    "result": "A working cell build with a self-centering fixture that placed parts consistently in a 50-cycle test, a simpler pneumatic design with fewer custom parts, a safety layout covered by one scanner, and a panel design revised for certification.",
+    "note": "The photos, CAD, software and data from this work are confidential. The images on this page are generic concept illustrations I drew from scratch to explain the engineering principles involved.",
+    "impact": "Self-centering fixture · 50-cycle validation · panel revised for UL 508A",
+    "skillUse": [
+      {
+        "skill": "Fixture design",
+        "application": "Applied 3-2-1 locating and self-centering clamping, then refined contact geometry from physical tests."
+      },
+      {
+        "skill": "FEA & design for stiffness",
+        "application": "Used FEA and hand calculations to find where a printed body flexed, then fixed it with geometry rather than more material."
+      },
+      {
+        "skill": "Parametric CAD",
+        "application": "Made robot placement, fixture count and frame size driving parameters in Onshape, with reach and interference checks."
+      },
+      {
+        "skill": "Robot simulation",
+        "application": "Simulated the cell in NVIDIA Isaac Sim and Gemini before building, to confirm reach and motion."
+      },
+      {
+        "skill": "Pneumatics",
+        "application": "Sized cylinders from force and pressure (F = P × A) and selected solenoid valves, regulators and flow controls."
+      },
+      {
+        "skill": "PCB design & bring-up",
+        "application": "Laid out a stepper-driver board in KiCad, then soldered it, wired it to the fixture and tested it."
+      },
+      {
+        "skill": "Industrial I/O & wiring",
+        "application": "Wired sensors and valves to EtherNet/IP remote I/O, including sourcing and sinking (PNP/NPN) inputs."
+      },
+      {
+        "skill": "Machine safety",
+        "application": "Laid out guarding and a scanner field, and wired a dual-channel safety relay with a manual reset."
+      },
+      {
+        "skill": "Control panels & UL 508A",
+        "application": "Prepared BOMs and electrical documents, and resolved grounding, disconnect, wire-colour and branch-protection findings."
+      },
+      {
+        "skill": "Vendor management",
+        "application": "Ran quotes and scope with an outside panel shop and tracked changes as the cell design evolved."
+      }
+    ],
+    "chapters": [
+      {
+        "title": "Locate first, then clamp.",
+        "text": "Good workholding starts with the 3-2-1 principle: three points define a plane, two an edge and one a stop. I designed the fixtures around it, then used printed prototypes to see how parts really seated and how clamping moved them. The final design was a self-centering pneumatic clamp, so any part in the size range centres itself with constant force.",
+        "image": "concept-locating",
+        "alt": "Concept illustration of the 3-2-1 locating principle: a part touching three rest buttons, two edge pins and one end stop, with clamp arrows",
+        "caption": "Generic illustration of 3-2-1 locating: three points set the plane, two the edge and one the stop, then the clamp holds the part against them."
+      },
+      {
+        "title": "Stiffness comes from geometry.",
+        "text": "Testing showed an early printed fixture body flexing under clamp load. Adding material was the obvious fix; changing the load path was the better one. This generic bracket study shows the same idea: a small gusset stiffens a corner more than doubling the thickness, for a fraction of the material.",
+        "image": "concept-bracket",
+        "caption": "Generic FEA illustration I made: the same load on three brackets. Colour is stress; deformation is exaggerated equally in each. The geometry and units are illustrative.",
+        "alt": "Three FEA panels comparing a plain angle bracket, a double-thickness bracket and a thin bracket with a gusset under the same load"
+      },
+      {
+        "title": "Guarding, safety and the panel.",
+        "text": "I laid out the guarding so fixed barriers and a single safety laser scanner cover the cell, wired through a dual-channel safety relay with a manual reset. I also worked through a UL 508A readiness review with an outside panel shop and reworked the panel design to clear its findings.",
+        "image": "concept-safety",
+        "caption": "Generic illustration of layered machine safety: fixed guarding, a scanner with warning and protective fields, and a two-channel stop circuit.",
+        "alt": "Concept illustration of a guarded robot cell with a laser scanner warning field, protective field, E-stop and stop circuit"
+      },
+      {
+        "title": "How the panel ties it together.",
+        "text": "Power is isolated and protected branch by branch, then converted to 24 V DC. Remote I/O on industrial Ethernet reads the sensors and drives the valve manifold, and one switch links the I/O, robot controllers and operator screen.",
+        "image": "concept-control-panel",
+        "caption": "Generic control-panel architecture diagram, drawn from scratch. It does not show the actual panel.",
+        "alt": "Concept illustration of an open control panel with colour-coded power, 24 V DC, Ethernet, I/O and air connections"
+      }
+    ],
+    "related": [
+      "vision-guided-finishing"
+    ],
+    "period": "Fall 2026",
+    "displayPeriod": "Fall 2026",
+    "currentWork": true,
+    "context": "Relling Systems · Work term",
+    "ndaNote": "This project is covered by a confidentiality agreement (NDA), so I can't share the actual photos, CAD, data or specific design details. The images on this page are generic concept illustrations I drew from scratch to show the ideas, and the text is kept general."
+  },
+  {
+    "id": "precisionmotion",
+    "title": "PrecisionMOTION",
+    "short": "Functioning robotic hand replica that mimics user inputs.",
+    "category": "Robotics",
+    "period": "2024",
+    "sortDate": 2024,
+    "context": "Personal & student projects",
+    "stage": "Completed",
+    "image": "precisionmotion-clean",
+    "originalImage": "images/precisionmotion.png",
+    "alt": "Robotic hand, sensor glove and controller on a workbench",
+    "caption": "Robotic-hand prototype and sensor glove. Photograph retouched and reframed for presentation.",
+    "skills": [
+      "Python",
+      "C++",
+      "OpenCV",
+      "Embedded Systems",
+      "SolidWorks",
+      "3D Printing"
+    ],
+    "intro": "Functioning robotic hand replica that mimics user inputs.",
+    "challenge": "The goal was to create a robotic hand system capable of translating user input into physical hand movement.",
+    "built": "The project combined mechanical design, sensor input, actuator control, prototyping, and software logic to produce a functioning robotic hand system.",
+    "role": "I contributed to mechanical design, prototyping, system integration, and control logic development.",
+    "result": "Built a working prototype that demonstrated real-time user input translated into robotic hand motion.",
+    "repo": null,
+    "originalGallery": [],
+    "currentWork": false,
+    "displayPeriod": "2024",
+    "impact": "Working hand prototype · input-to-motion integration",
+    "skillUse": [
+      {
+        "skill": "SolidWorks & 3D printing",
+        "application": "Designed and iterated the hand mechanism and printed parts."
+      },
+      {
+        "skill": "Embedded C++",
+        "application": "Mapped flex-sensor input to Arduino-driven servo motion."
+      },
+      {
+        "skill": "Calibration & integration",
+        "application": "Connected the glove, breadboard electronics and hand, then tuned the response."
+      },
+      {
+        "skill": "Python / OpenCV",
+        "application": "Developed the software and input-processing side documented in the original project."
+      }
+    ],
+    "chapters": [
+      {
+        "title": "An input path you can follow",
+        "text": "The original build used a flex-sensor glove, an Arduino and servo actuation to translate finger movement into hand motion. Mechanical fit, sensor calibration and wiring had to work together for the replica to respond consistently."
+      }
+    ],
+    "legacy": "PREMOTION",
+    "related": []
+  },
+  {
+    "id": "vision-guided-finishing",
+    "title": "Vision-guided robotic edge finishing",
+    "short": "A camera finds the edge of the part, then a robot-held finishing tool follows it with controlled contact.",
+    "category": "Robotics",
+    "stage": "Physical trials",
+    "thumb": "concept-finishing-thumb",
+    "image": "concept-finishing",
+    "alt": "Concept render of vision-guided edge finishing: an overhead camera with a ring light watches a panel while a collaborative robot presses an orbital finishing pad along its edge, rough ahead of the pad and polished behind it",
+    "caption": "Concept render of vision-guided edge finishing: the overhead camera finds the edge, then the robot runs a finishing pad along it with controlled downforce. Modelled from scratch with generic geometry.",
+    "skills": [
+      "Robot integration",
+      "Tool integration",
+      "Computer vision",
+      "Camera calibration",
+      "Path planning",
+      "Force control",
+      "Simulation",
+      "Process testing"
+    ],
+    "intro": "Bringing up a vision-guided finishing process on a collaborative robot: choosing, mounting and wiring the tool, stereo vision and calibration, a physical test rig and trials.",
+    "challenge": "A finishing tool has to follow the real edge of each part, hold a useful contact angle and press with a controlled force. That ties together camera calibration, geometry, tool integration, software and testing on the real machine.",
+    "contributions": [
+      "Selected, mounted and wired an electric finishing tool and brought it up on a collaborative robot.",
+      "Worked on stereo camera calibration and the camera-to-robot transform that places detected edges in robot coordinates.",
+      "Tested edge detection, touch-based geometry correction and toolpath previews on the physical setup.",
+      "Used motion-simulation playback and force logs to compare commanded and measured behaviour.",
+      "Built the physical test setup and ran trials, adjusting the setup between runs."
+    ],
+    "result": "The process went from dry runs to working vision-guided passes on the physical setup. Force control and process tuning were still in development at the end of the term.",
+    "note": "The photos, CAD, software and data from this work are confidential. The images on this page are generic concept illustrations I drew from scratch to explain the engineering principles involved.",
+    "impact": "Working vision-guided passes on the physical setup",
+    "skillUse": [
+      {
+        "skill": "Tool integration",
+        "application": "Chose, mounted and wired an electric finishing tool and integrated it with the robot and test setup."
+      },
+      {
+        "skill": "Vision & calibration",
+        "application": "Worked with stereo capture, boundary detection and the camera-to-robot transform."
+      },
+      {
+        "skill": "Process testing",
+        "application": "Ran edge-detection, toolpath-preview and contact trials on the physical setup, and adjusted the rig between runs."
+      },
+      {
+        "skill": "Motion simulation",
+        "application": "Played back planned joint motion and tool orientation before running it on hardware."
+      },
+      {
+        "skill": "Force diagnostics",
+        "application": "Compared measured force, commands, controller phase and stop events to understand contact behaviour."
+      }
+    ],
+    "chapters": [
+      {
+        "title": "Calibrate, then trust the camera.",
+        "text": "Detected edges are only useful once the camera and robot agree on where things are. Calibration finds that one fixed transform: the robot shows a target to the camera in many poses, and the transform that makes every pose agree is solved once. After that, any point the camera sees can be sent to the robot.",
+        "image": "concept-calibration",
+        "alt": "Concept illustration of camera-to-robot calibration: a robot shows a checkerboard to a fixed camera, linking the robot, board and camera frames",
+        "caption": "Generic illustration of camera-to-robot calibration: the robot shows a target to the camera in several poses, and one fixed transform is solved."
+      },
+      {
+        "title": "Seeing shape in 3D.",
+        "text": "Depth comes from triangulation: two viewpoints a known distance apart see the same point at different angles, which fixes how far away it is. This generic stereo-vision diagram shows the principle.",
+        "image": "concept-stereo",
+        "caption": "Generic illustration of stereo vision: two cameras a known distance apart triangulate each point to recover depth.",
+        "alt": "Concept illustration of stereo vision: two cameras on a known baseline see the same point on a curved surface from two angles, producing a point cloud"
+      },
+      {
+        "title": "Learning on the real machine.",
+        "text": "Previews and simulation caught problems early, but the physical trials taught the most: how the setup had to change between runs, how contact behaved under force control, and why logging enough data to explain every stop matters."
+      }
+    ],
+    "related": [
+      "robot-cell-fixturing"
+    ],
+    "period": "Fall 2026",
+    "displayPeriod": "Fall 2026",
+    "currentWork": true,
+    "context": "Relling Systems · Work term",
+    "ndaNote": "This project is covered by a confidentiality agreement (NDA), so I can't share the actual photos, CAD, data or specific design details. The images on this page are generic concept illustrations I drew from scratch to show the ideas, and the text is kept general."
+  },
+  {
+    "id": "ai-vision-inspection",
+    "title": "AI vision inspection cell",
+    "short": "Robot handling and machine-vision integration for automated defect inspection.",
+    "category": "Robotics",
+    "period": "2024–2026",
+    "displayPeriod": "2024–2026 work terms",
+    "sortDate": 2025,
+    "context": "A. Berger Precision · Co-op",
+    "stage": "Industry project",
+    "image": "inspection-cad-poster",
+    "alt": "CAD animation frame of the inspection cell and robot-handling workflow.",
+    "caption": "CAD animation frame of the inspection cell and robot-handling workflow.",
+    "skills": [
+      "FANUC CRX",
+      "Machine vision",
+      "Rexroth ctrlX",
+      "Model training",
+      "System integration"
+    ],
+    "intro": "Robot handling and machine-vision integration for automated defect inspection.",
+    "challenge": "Inspection required a coordinated sequence: handle the part, present it consistently to the camera, evaluate the image and route it according to the result.",
+    "contributions": [
+      "Supported image capture, model-training iterations and inspection configuration.",
+      "Tuned thresholds and validated pass/fail behaviour.",
+      "Assisted FANUC CRX-5iA motion, safety-device integration and inspection-workflow testing."
+    ],
+    "result": "Contributed to the robot-handling and inspection workflow across programming, configuration and validation. The system combines a Rexroth ctrlX PLC, a modified gantry and FANUC handling.",
+    "currentWork": false,
+    "impact": "Robot handling + vision inspection integration",
+    "skillUse": [
+      {
+        "skill": "Computer vision",
+        "application": "Worked on image capture, model iterations and threshold settings for defect inspection."
+      },
+      {
+        "skill": "FANUC robotics",
+        "application": "Supported robot motion and part presentation in the inspection workflow."
+      },
+      {
+        "skill": "Automation integration",
+        "application": "Helped coordinate handling, gantry and PLC states."
+      },
+      {
+        "skill": "Validation",
+        "application": "Checked pass/fail behaviour and documented the workflow."
+      }
+    ],
+    "chapters": [
+      {
+        "title": "Connect the inspection sequence",
+        "text": "A good inspection model is only one component of the cell. Consistent presentation, robot sequencing, PLC states and operator recovery also determine whether the workflow is useful. The original flowchart records how those stages connect.",
+        "image": "inspection-workflow",
+        "caption": "Original inspection workflow and safety-state diagram.",
+        "alt": "Original inspection workflow and safety-state diagram."
+      }
+    ],
+    "video": {
+      "file": "inspection-cad.mp4",
+      "poster": "inspection-cad-poster",
+      "caption": "Original CAD workflow animation, with its existing watermark. This recording shows the cell design, not physical production footage.",
+      "title": "Inspect the cell sequence"
+    },
+    "legacy": "AIVIS",
+    "related": [
+      "3d-vision-pick-place"
+    ]
+  },
+  {
+    "id": "tron-haptics",
+    "title": "TRON Haptics",
+    "short": "Wearable glove concept that adjusts resistance to simulate touch sensations in VR.",
+    "category": "Wearable Technology",
+    "period": "2025",
+    "sortDate": 2025,
+    "context": "Personal & student projects",
+    "stage": "Completed",
+    "image": "haptic-hardware-centred",
+    "originalImage": "images/tron-haptics.png",
+    "alt": "Physical haptic glove, electronics and tendon routing on a dark background",
+    "caption": "Original photograph of the wearable prototype and control electronics.",
+    "skills": [
+      "C",
+      "Python",
+      "Embedded Systems",
+      "IMU",
+      "Motor Control",
+      "3D Printing"
+    ],
+    "intro": "Wearable glove concept that adjusts resistance to simulate touch sensations in VR.",
+    "challenge": "Virtual reality often lacks realistic touch feedback. This project explored wearable resistance-based haptics for more immersive interaction.",
+    "built": "The glove concept combined IMU input, embedded control, mechanical resistance, and 3D-printed components.",
+    "role": "I contributed to design, prototyping, and hardware-software integration planning.",
+    "result": "Created a portfolio-ready wearable haptics concept with clear links between mechanical design, sensors, and embedded control.",
+    "repo": null,
+    "originalGallery": [],
+    "currentWork": false,
+    "displayPeriod": "2025",
+    "impact": "Wearable prototype · motor-driven finger resistance",
+    "skillUse": [
+      {
+        "skill": "Mechanical prototyping",
+        "application": "Built printed finger mounts and tendon routing for motor-driven resistance."
+      },
+      {
+        "skill": "Python / C++",
+        "application": "Worked on hand tracking and the connection between the virtual interaction and glove response."
+      },
+      {
+        "skill": "Embedded control",
+        "application": "Integrated sensors, motor control and communication in the wearable prototype."
+      }
+    ],
+    "chapters": [
+      {
+        "title": "Make contact feel physical",
+        "text": "The glove uses motor-driven tension through tendons and printed finger mounts. The original work also explores camera-based hand tracking and Bluetooth communication, connecting the virtual hand interaction to resistance at the fingers."
+      }
+    ],
+    "video": {
+      "file": "haptic-tracking.mp4",
+      "poster": "haptic-tracking-poster",
+      "caption": "Original hand-tracking demonstration: physical glove beside the laptop display.",
+      "title": "See the hand-tracking prototype"
+    },
+    "legacy": "TH",
+    "related": []
+  },
+  {
+    "id": "magnetic-gripper-tooling",
+    "title": "Magnetic gripper tooling redesign",
+    "short": "Investigating repeated gripper breakage through FEA, geometry changes and printed iterations.",
+    "category": "Mechanical",
+    "period": "2024–2026",
+    "displayPeriod": "2024–2026 work terms",
+    "sortDate": 2025,
+    "context": "A. Berger Precision · Co-op",
+    "stage": "Industry project",
+    "image": "gripper-fea",
+    "alt": "Original gripper design and finite-element-analysis comparison.",
+    "caption": "Original gripper design and finite-element-analysis comparison.",
+    "skills": [
+      "SolidWorks",
+      "SimScale FEA",
+      "Design iteration",
+      "3D printing",
+      "End-of-arm tooling"
+    ],
+    "intro": "Investigating repeated gripper breakage through FEA, geometry changes and printed iterations.",
+    "challenge": "The pneumatically activated magnetic gripper experienced repeated mechanical failures. The tooling needed a stronger load path without making manufacturing or assembly unnecessarily difficult.",
+    "contributions": [
+      "Used SimScale FEA to investigate the weak region.",
+      "Iterated magnet stand-off, material choice and reinforcing geometry.",
+      "Developed a lofted boss and support-free printed geometry."
+    ],
+    "result": "The original project record reports no failures in subsequent testing after the redesign. The test duration was not recorded, so this is a prototype result rather than a service-life rating.",
+    "currentWork": false,
+    "impact": "Reinforced load path · no failures reported in subsequent testing",
+    "skillUse": [
+      {
+        "skill": "FEA",
+        "application": "Used simulation to locate a weak region and compare the revised geometry."
+      },
+      {
+        "skill": "Mechanical design",
+        "application": "Adjusted the magnet spacing and reinforced the load path."
+      },
+      {
+        "skill": "Design for printing",
+        "application": "Reduced support requirements and simplified the printable part."
+      }
+    ],
+    "chapters": [
+      {
+        "title": "Use failure to guide the next revision",
+        "text": "I examined the recurring breakage, used FEA to locate the stressed region and revised the geometry around it. The resulting design used a lofted boss and manufacturing changes to improve the part, then returned to physical testing.",
+        "image": "gripper-iterations",
+        "caption": "Original sequence of tooling design revisions.",
+        "alt": "Original sequence of tooling design revisions."
+      }
+    ],
+    "legacy": "EOTD",
+    "related": []
+  },
+  {
+    "id": "autolathe",
+    "title": "AUTOlathe",
+    "short": "Model lathe designed to carve user-drawn profiles.",
+    "category": "Mechanical Design",
+    "period": "2023",
+    "sortDate": 2023,
+    "context": "Personal & student projects",
+    "stage": "Completed",
+    "image": "lathe-prototype",
+    "originalImage": "images/autolathe.png",
+    "alt": "Physical LEGO EV3 lathe prototype with original V1 to V3 cut-quality annotations",
+    "caption": "Original prototype presentation image, including the successive cut-quality samples.",
+    "skills": [
+      "RobotC",
+      "SolidWorks",
+      "Sensors",
+      "Servos",
+      "Mechanical Design"
+    ],
+    "intro": "Model lathe designed to carve user-drawn profiles.",
+    "challenge": "The goal was to create a small automated lathe system that could follow a user-defined profile.",
+    "built": "The project used mechanical design, sensor feedback, servos, and control logic to move tooling based on the intended profile.",
+    "role": "I contributed to mechanical design, control logic, prototyping, and system testing.",
+    "result": "Built a functional model demonstrating automated profile carving on a small-scale lathe concept.",
+    "repo": null,
+    "originalGallery": [],
+    "currentWork": false,
+    "displayPeriod": "2023",
+    "impact": "Working team prototype · automated profile carving",
+    "skillUse": [
+      {
+        "skill": "RobotC",
+        "application": "Developed profile logic and motor sequencing on the EV3 platform."
+      },
+      {
+        "skill": "Mechanism design",
+        "application": "Worked with rack-and-pinion X/Y travel and a rotating foam workpiece."
+      },
+      {
+        "skill": "Prototype testing",
+        "application": "Iterated the cutter mounting and compared cut results."
+      }
+    ],
+    "chapters": [
+      {
+        "title": "Turn a drawn profile into coordinated motion",
+        "text": "Our team used a LEGO EV3 platform, a rotating foam workpiece and rack-and-pinion axes. I contributed to the mechanism, control logic and testing that turned the profile into a physical cut.",
+        "image": "lathe-sketch",
+        "caption": "Original mechanism and workpiece sketches.",
+        "alt": "Original mechanism and workpiece sketches."
+      }
+    ],
+    "video": {
+      "file": "lathe-run.mp4",
+      "poster": "lathe-run-poster",
+      "caption": "Original recording of the physical AutoLathe prototype running on the workbench.",
+      "title": "Watch the prototype run"
+    },
+    "legacy": "AL",
+    "related": []
+  },
+  {
+    "id": "production-traceability-printer",
+    "title": "Production traceability printer",
+    "short": "An adjustable inkjet-printer installation and operator visibility improvements on a PET foam line.",
+    "category": "Mechanical",
+    "period": "Jan–Apr 2024",
+    "displayPeriod": "2024",
+    "sortDate": 2024,
+    "context": "Armacell Canada · Co-op",
+    "stage": "Industry project",
+    "image": "printer-installation",
+    "alt": "Actual printer installation marking a PET foam block on the production line.",
+    "caption": "Actual printer installation marking a PET foam block on the production line.",
+    "skills": [
+      "SolidWorks",
+      "Mechanical design",
+      "Manufacturing",
+      "Technical documentation"
+    ],
+    "intro": "An adjustable inkjet-printer installation and operator visibility improvements on a PET foam line.",
+    "challenge": "The printer had to mark moving blocks within tight installation clearances, remain accessible for cartridge changes, and let operators inspect the marking after the blocks flipped.",
+    "contributions": [
+      "Designed an adjustable printer mount in SolidWorks around the installation and maintenance constraints.",
+      "Developed the alignment and collision-clearance approach.",
+      "Added a mirror and lighting arrangement for viewing the printed data.",
+      "Prepared printer programming, work instructions and safety labels."
+    ],
+    "result": "Delivered a practical mounting and operator-inspection workflow for the production traceability system.",
+    "currentWork": false,
+    "impact": "Adjustable mount · accessible maintenance · visible print checks",
+    "skillUse": [
+      {
+        "skill": "SolidWorks",
+        "application": "Designed the adjustable mount around the printer, line geometry and cartridge access."
+      },
+      {
+        "skill": "Manufacturing integration",
+        "application": "Resolved positioning and collision constraints at the installation."
+      },
+      {
+        "skill": "Operator documentation",
+        "application": "Prepared instructions, labels and printer-programming guidance."
+      }
+    ],
+    "chapters": [
+      {
+        "title": "Design around the operator as well as the printer",
+        "text": "The mount needed to hold alignment without blocking normal service. After the cooling tower flipped the block, the new mirror and light made the printed information visible from the operator’s position.",
+        "image": "printer-visibility",
+        "caption": "Installed mirror and lighting for operator print checks.",
+        "alt": "Installed mirror and lighting for operator print checks."
+      },
+      {
+        "title": "From constraints to an installation",
+        "text": "The early concept connected the printer position, adjustability and maintenance access. Those constraints drove the detailed mount and work instructions.",
+        "image": "printer-sketch",
+        "caption": "Original installation concept sketch.",
+        "alt": "Original installation concept sketch."
+      }
+    ],
+    "legacy": "PTP",
+    "related": [],
+    "focus": "60% 45%"
+  },
+  {
+    "id": "handwritten-digit-recognition",
+    "title": "Handwritten Digit Recognition App",
+    "short": "Interactive PyTorch app that classifies single handwritten digits from 0 to 9 using a CNN trained on the MNIST dataset.",
+    "category": "Machine Learning",
+    "period": "2026",
+    "sortDate": 2026,
+    "context": "Personal & student projects",
+    "stage": "Completed",
+    "image": "digit-app",
+    "originalImage": "images/digit_app.png",
+    "alt": "Handwritten Digit Recognition App project",
+    "caption": "Handwritten Digit Recognition App",
+    "skills": [
+      "Python",
+      "PyTorch",
+      "CNN",
+      "Gradio",
+      "Computer Vision",
+      "MNIST"
+    ],
+    "intro": "Interactive PyTorch app that classifies single handwritten digits from 0 to 9 using a CNN trained on the MNIST dataset.",
+    "challenge": "I wanted to build a beginner-friendly machine learning project that went beyond training a common MNIST model by turning it into a usable app with real-time drawing input.",
+    "built": "I trained a convolutional neural network in PyTorch on MNIST, saved the trained model, and built a Gradio interface where users can draw a digit. The app preprocesses the drawing by converting it to grayscale, inverting it, cropping and centering the digit, resizing it to 28x28, and normalizing it before sending it into the model.",
+    "role": "I built the training pipeline, model architecture, saved-model loading flow, preprocessing pipeline, Gradio interface, and GitHub-ready project structure.",
+    "result": "Completed a working machine learning demo that predicts single handwritten digits and displays the model confidence scores along with the processed 28x28 image the model receives.",
+    "repo": "https://github.com/ConnorSequeira/handwritten-digit-recognition-pytorch",
+    "originalGallery": [],
+    "currentWork": false,
+    "displayPeriod": "2026",
+    "impact": "Working PyTorch classifier with confidence and input preview",
+    "skillUse": [
+      {
+        "skill": "PyTorch / CNNs",
+        "application": "Trained the digit classifier on MNIST."
+      },
+      {
+        "skill": "Image processing",
+        "application": "Converted the drawn input into the 28×28 format expected by the model."
+      },
+      {
+        "skill": "Gradio",
+        "application": "Built an interface showing the prediction, confidence and processed image."
+      }
+    ],
+    "related": [],
+    "fit": "contain",
+    "fitBg": "#ffffff"
+  },
+  {
+    "id": "arduino-sensor-system",
+    "title": "Arduino Smart Garage Door Opener",
+    "short": "Arduino-powered miniature garage door opener that detects a waiting car, moves through closed, opening, and open states, and shows live LCD and LED feedback.",
+    "category": "Embedded Systems",
+    "period": "2026",
+    "sortDate": 2026,
+    "context": "Personal & student projects",
+    "stage": "Completed",
+    "image": "garage-closed",
+    "originalImage": "images/door_closed.png",
+    "alt": "Arduino Smart Garage Door Opener original portfolio visual",
+    "caption": "Arduino Smart Garage Door Opener — original portfolio visual.",
+    "skills": [
+      "Arduino",
+      "C++",
+      "Ultrasonic Sensor",
+      "LCD",
+      "Servo",
+      "LEDs",
+      "State Logic"
+    ],
+    "intro": "Arduino-powered miniature garage door opener that detects a waiting car, moves through closed, opening, and open states, and shows live LCD and LED feedback.",
+    "challenge": "I wanted to turn a beginner Arduino sensor circuit into a complete automation-style project that behaves like a real access system instead of just reading distance values.",
+    "built": "I built a small garage door prototype using an ultrasonic sensor to detect a car, a servo-controlled door to simulate opening and closing, a 16x2 LCD for live messages, and three status LEDs for closed, moving, and open states. The logic waits for a stable car detection, opens the door, gives the driver a green-enter state, then can return to closed after the vehicle clears.",
+    "role": "I designed the project concept, wired the Arduino circuit, programmed the state-based control logic, tuned the distance and timing thresholds, tested the LCD/LED/servo behavior, and created clean website images for the portfolio.",
+    "result": "Completed a working embedded systems prototype that demonstrates sensor input, timed decision logic, servo actuation, LCD feedback, and traffic-light style user guidance in a compact garage-door model.",
+    "repo": "https://github.com/ConnorSequeira/arduino-smart-garage-door-opener",
+    "originalGallery": [
+      {
+        "src": "images/door_closed.png",
+        "label": "Door closed"
+      },
+      {
+        "src": "images/door_opening.png",
+        "label": "Door opening"
+      },
+      {
+        "src": "images/door_open.png",
+        "label": "Door open"
+      }
+    ],
+    "currentWork": false,
+    "displayPeriod": "2026",
+    "impact": "Complete sensor → state logic → actuator loop",
+    "skillUse": [
+      {
+        "skill": "Arduino / C++",
+        "application": "Implemented closed, opening and open states with timed transitions."
+      },
+      {
+        "skill": "Sensors & actuation",
+        "application": "Connected ultrasonic detection to servo movement."
+      },
+      {
+        "skill": "Operator feedback",
+        "application": "Used LCD messages and LEDs to make system state visible."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "industrial-robot-cell-optimization",
+    "title": "Industrial Robot Cell Optimization",
+    "short": "Automation work involving robot logic, motion tuning, troubleshooting, and 3D vision integration in manufacturing cells.",
+    "category": "Automation",
+    "period": "2025",
+    "sortDate": 2025,
+    "context": "Automation experience",
+    "stage": "Completed",
+    "image": "industrial-cell",
+    "originalImage": "images/industrial-robot-cell.png",
+    "alt": "Industrial Robot Cell Optimization original portfolio visual",
+    "caption": "Project visual from the original portfolio.",
+    "skills": [
+      "Robot Programming",
+      "UR5e",
+      "FANUC CRX",
+      "Mech-Mind",
+      "3D Vision"
+    ],
+    "intro": "Automation work involving robot logic, motion tuning, troubleshooting, and 3D vision integration in manufacturing cells.",
+    "challenge": "Industrial robot cells need reliable motion, accurate pick/place behavior, and clear troubleshooting workflows to reduce downtime.",
+    "built": "I worked on robot program flow, TCP and pick/place adjustments, motion tuning, vision-system troubleshooting, and practical improvements around production robot cells.",
+    "role": "My role focused on diagnosing issues, improving logic flow, supporting robot programming changes, and helping connect operator feedback to technical fixes.",
+    "result": "Strengthened my ability to work with real automation systems, troubleshoot under production constraints, and communicate technical changes clearly.",
+    "repo": null,
+    "originalGallery": [],
+    "currentWork": false,
+    "displayPeriod": "2025",
+    "impact": "Industrial automation experience overview",
+    "related": [
+      "3d-vision-pick-place",
+      "ai-vision-inspection",
+      "magnetic-gripper-tooling"
+    ],
+    "skillUse": [
+      {
+        "skill": "Robot programming",
+        "application": "Adjusted program flow, TCP settings and pick/place behaviour."
+      },
+      {
+        "skill": "Vision troubleshooting",
+        "application": "Worked on Mech-Mind recognition and robot-camera coordination."
+      },
+      {
+        "skill": "Production support",
+        "application": "Communicated changes and debugged behaviour under real manufacturing constraints."
+      }
+    ],
+    "focus": "50% 85%"
+  },
+  {
+    "id": "ros2-object-tracker",
+    "title": "ROS2 Object Tracking System",
+    "short": "Planned camera-based object tracking project to develop ROS2, Python, and robotics software skills.",
+    "category": "Robotics Software",
+    "period": "Planned",
+    "sortDate": 2027,
+    "context": "Personal & student projects",
+    "stage": "Planned",
+    "image": null,
+    "originalImage": null,
+    "alt": "ROS2 Object Tracking System project",
+    "caption": "ROS2 Object Tracking System",
+    "skills": [
+      "ROS2",
+      "Python",
+      "OpenCV",
+      "Robotics"
+    ],
+    "intro": "Planned camera-based object tracking project to develop ROS2, Python, and robotics software skills.",
+    "challenge": "I wanted a practical software project that connects my robotics background with real-time perception and ROS2 workflows.",
+    "built": "The first version is planned around separate ROS2 nodes for camera input, object detection, and tracking output. The project will start with OpenCV-based detection before expanding toward more advanced perception.",
+    "role": "I will be responsible for software setup, ROS2 node structure, perception logic, testing, documentation, and final portfolio presentation.",
+    "result": "Planned for 2027. The goal is to create a clean, demo-ready robotics software project with GitHub documentation and a short video walkthrough.",
+    "repo": null,
+    "originalGallery": [],
+    "currentWork": false,
+    "displayPeriod": "2027 · Planned",
+    "impact": "Planned for 2027 · robotics software project",
+    "skillUse": [
+      {
+        "skill": "ROS2 / Python",
+        "application": "Planned: separate ROS2 nodes for camera input, object detection and tracking output."
+      },
+      {
+        "skill": "OpenCV",
+        "application": "Planned: OpenCV-based detection first, then more advanced perception."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "gestura",
+    "title": "Gestura",
+    "short": "IMU-controlled drone concept that translates hand motion into intuitive flight commands.",
+    "category": "Robotics",
+    "period": "Planned",
+    "sortDate": 2027,
+    "context": "Personal & student projects",
+    "stage": "Planned",
+    "image": null,
+    "originalImage": null,
+    "alt": "Gestura project",
+    "caption": "Gestura",
+    "skills": [
+      "C++",
+      "SolidWorks",
+      "Arduino",
+      "Sensors",
+      "3D Printing"
+    ],
+    "intro": "IMU-controlled drone concept that translates hand motion into intuitive flight commands.",
+    "challenge": "Traditional drone controls can feel unintuitive for new users. Gestura explores body-mounted motion control as a more natural control interface.",
+    "built": "The project concept combines an IMU-based wearable controller, microcontroller logic, mechanical mounting, and drone command mapping.",
+    "role": "I will work on the concept, mechanical design direction, system planning, and prototype development roadmap.",
+    "result": "Planned for 2027. Future work includes prototype development, hardware testing, control refinement, and a working demo.",
+    "repo": null,
+    "originalGallery": [],
+    "currentWork": false,
+    "displayPeriod": "2027 · Planned",
+    "impact": "Planned for 2027 · wearable drone-control concept",
+    "skillUse": [
+      {
+        "skill": "System planning",
+        "application": "Mapping the proposed IMU input to drone commands."
+      },
+      {
+        "skill": "Mechanical & embedded design",
+        "application": "Planning the wearable mount and controller prototype."
+      }
+    ],
+    "related": []
+  }
+]

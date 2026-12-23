@@ -1,0 +1,631 @@
+[
+  {
+    "name": "precisionmotion",
+    "variants": [
+      {
+        "file": "precisionmotion-640.webp",
+        "width": 640,
+        "height": 891,
+        "bytes": 106600
+      },
+      {
+        "file": "precisionmotion-1280.webp",
+        "width": 1121,
+        "height": 1560,
+        "bytes": 273886
+      }
+    ]
+  },
+  {
+    "name": "tron-haptics",
+    "variants": [
+      {
+        "file": "tron-haptics-640.webp",
+        "width": 640,
+        "height": 853,
+        "bytes": 51968
+      },
+      {
+        "file": "tron-haptics-1280.webp",
+        "width": 1280,
+        "height": 1707,
+        "bytes": 160310
+      }
+    ]
+  },
+  {
+    "name": "garage-closed",
+    "variants": [
+      {
+        "file": "garage-closed-640.webp",
+        "width": 640,
+        "height": 640,
+        "bytes": 6698
+      },
+      {
+        "file": "garage-closed-1280.webp",
+        "width": 1254,
+        "height": 1254,
+        "bytes": 16192
+      }
+    ]
+  },
+  {
+    "name": "garage-opening",
+    "variants": [
+      {
+        "file": "garage-opening-640.webp",
+        "width": 640,
+        "height": 800,
+        "bytes": 9492
+      },
+      {
+        "file": "garage-opening-1280.webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 19800
+      }
+    ]
+  },
+  {
+    "name": "garage-open",
+    "variants": [
+      {
+        "file": "garage-open-640.webp",
+        "width": 640,
+        "height": 640,
+        "bytes": 6560
+      },
+      {
+        "file": "garage-open-1280.webp",
+        "width": 1254,
+        "height": 1254,
+        "bytes": 16574
+      }
+    ]
+  },
+  {
+    "name": "industrial-cell",
+    "variants": [
+      {
+        "file": "industrial-cell-640.webp",
+        "width": 640,
+        "height": 480,
+        "bytes": 48644
+      },
+      {
+        "file": "industrial-cell-1280.webp",
+        "width": 1280,
+        "height": 960,
+        "bytes": 124378
+      }
+    ]
+  },
+  {
+    "name": "autolathe",
+    "variants": [
+      {
+        "file": "autolathe-640.webp",
+        "width": 640,
+        "height": 480,
+        "bytes": 30760
+      },
+      {
+        "file": "autolathe-1280.webp",
+        "width": 1280,
+        "height": 960,
+        "bytes": 87884
+      }
+    ]
+  },
+  {
+    "name": "precisionmotion-original",
+    "variants": [
+      {
+        "file": "precisionmotion-original-640.webp",
+        "width": 640,
+        "height": 480,
+        "bytes": 25490
+      },
+      {
+        "file": "precisionmotion-original-1280.webp",
+        "width": 1280,
+        "height": 960,
+        "bytes": 83782
+      }
+    ]
+  },
+  {
+    "name": "tron-original",
+    "variants": [
+      {
+        "file": "tron-original-640.webp",
+        "width": 640,
+        "height": 480,
+        "bytes": 32210
+      },
+      {
+        "file": "tron-original-1280.webp",
+        "width": 1280,
+        "height": 960,
+        "bytes": 104804
+      }
+    ]
+  },
+  {
+    "name": "precisionmotion-clean",
+    "variants": [
+      {
+        "file": "precisionmotion-clean-640.webp",
+        "width": 640,
+        "height": 427,
+        "bytes": 55762
+      },
+      {
+        "file": "precisionmotion-clean-1280.webp",
+        "width": 1280,
+        "height": 853,
+        "bytes": 197706
+      }
+    ]
+  },
+  {
+    "name": "bin-picking",
+    "variants": [
+      {
+        "file": "bin-picking-640.webp",
+        "width": 640,
+        "height": 480,
+        "bytes": 59318
+      },
+      {
+        "file": "bin-picking-1280.webp",
+        "width": 1280,
+        "height": 960,
+        "bytes": 163898
+      }
+    ]
+  },
+  {
+    "name": "bin-detection",
+    "variants": [
+      {
+        "file": "bin-detection-640.webp",
+        "width": 640,
+        "height": 420,
+        "bytes": 55444
+      },
+      {
+        "file": "bin-detection-1280.webp",
+        "width": 1280,
+        "height": 839,
+        "bytes": 163694
+      }
+    ]
+  },
+  {
+    "name": "bin-cell",
+    "variants": [
+      {
+        "file": "bin-cell-640.webp",
+        "width": 640,
+        "height": 470,
+        "bytes": 48482
+      },
+      {
+        "file": "bin-cell-1280.webp",
+        "width": 1280,
+        "height": 939,
+        "bytes": 117510
+      }
+    ]
+  },
+  {
+    "name": "inspection-workflow",
+    "variants": [
+      {
+        "file": "inspection-workflow-640.webp",
+        "width": 640,
+        "height": 414,
+        "bytes": 11890
+      },
+      {
+        "file": "inspection-workflow-1280.webp",
+        "width": 1280,
+        "height": 828,
+        "bytes": 34292
+      }
+    ]
+  },
+  {
+    "name": "gripper-fea",
+    "variants": [
+      {
+        "file": "gripper-fea-640.webp",
+        "width": 640,
+        "height": 360,
+        "bytes": 9390
+      },
+      {
+        "file": "gripper-fea-1280.webp",
+        "width": 1280,
+        "height": 720,
+        "bytes": 22456
+      }
+    ]
+  },
+  {
+    "name": "gripper-iterations",
+    "variants": [
+      {
+        "file": "gripper-iterations-640.webp",
+        "width": 640,
+        "height": 360,
+        "bytes": 19630
+      },
+      {
+        "file": "gripper-iterations-1280.webp",
+        "width": 1280,
+        "height": 720,
+        "bytes": 49170
+      }
+    ]
+  },
+  {
+    "name": "printer-installation",
+    "variants": [
+      {
+        "file": "printer-installation-640.webp",
+        "width": 640,
+        "height": 480,
+        "bytes": 49066
+      },
+      {
+        "file": "printer-installation-1280.webp",
+        "width": 1280,
+        "height": 960,
+        "bytes": 149324
+      }
+    ]
+  },
+  {
+    "name": "printer-visibility",
+    "variants": [
+      {
+        "file": "printer-visibility-640.webp",
+        "width": 640,
+        "height": 480,
+        "bytes": 28242
+      },
+      {
+        "file": "printer-visibility-1280.webp",
+        "width": 1280,
+        "height": 960,
+        "bytes": 69066
+      }
+    ]
+  },
+  {
+    "name": "printer-sketch",
+    "variants": [
+      {
+        "file": "printer-sketch-640.webp",
+        "width": 640,
+        "height": 324,
+        "bytes": 5966
+      },
+      {
+        "file": "printer-sketch-1280.webp",
+        "width": 1280,
+        "height": 647,
+        "bytes": 20148
+      }
+    ]
+  },
+  {
+    "name": "lathe-prototype",
+    "variants": [
+      {
+        "file": "lathe-prototype-640.webp",
+        "width": 640,
+        "height": 480,
+        "bytes": 35282
+      },
+      {
+        "file": "lathe-prototype-1280.webp",
+        "width": 1280,
+        "height": 960,
+        "bytes": 98450
+      }
+    ]
+  },
+  {
+    "name": "lathe-sketch",
+    "variants": [
+      {
+        "file": "lathe-sketch-640.webp",
+        "width": 640,
+        "height": 360,
+        "bytes": 9950
+      },
+      {
+        "file": "lathe-sketch-1280.webp",
+        "width": 1280,
+        "height": 720,
+        "bytes": 25520
+      }
+    ]
+  },
+  {
+    "name": "haptic-hardware",
+    "variants": [
+      {
+        "file": "haptic-hardware-640.webp",
+        "width": 640,
+        "height": 360,
+        "bytes": 11224
+      },
+      {
+        "file": "haptic-hardware-1280.webp",
+        "width": 1280,
+        "height": 720,
+        "bytes": 35082
+      }
+    ]
+  },
+  {
+    "name": "bin-picking-run-poster",
+    "variants": [
+      {
+        "file": "bin-picking-run-poster-640.webp",
+        "width": 640,
+        "height": 360,
+        "bytes": 7448
+      },
+      {
+        "file": "bin-picking-run-poster-1280.webp",
+        "width": 1280,
+        "height": 720,
+        "bytes": 14798
+      }
+    ]
+  },
+  {
+    "name": "inspection-cad-poster",
+    "variants": [
+      {
+        "file": "inspection-cad-poster-640.webp",
+        "width": 640,
+        "height": 360,
+        "bytes": 19602
+      },
+      {
+        "file": "inspection-cad-poster-1280.webp",
+        "width": 1280,
+        "height": 720,
+        "bytes": 50658
+      }
+    ]
+  },
+  {
+    "name": "lathe-run-poster",
+    "variants": [
+      {
+        "file": "lathe-run-poster-640.webp",
+        "width": 640,
+        "height": 360,
+        "bytes": 6440
+      },
+      {
+        "file": "lathe-run-poster-1280.webp",
+        "width": 1280,
+        "height": 720,
+        "bytes": 12628
+      }
+    ]
+  },
+  {
+    "name": "haptic-tracking-poster",
+    "variants": [
+      {
+        "file": "haptic-tracking-poster-640.webp",
+        "width": 640,
+        "height": 362,
+        "bytes": 38010
+      },
+      {
+        "file": "haptic-tracking-poster-1280.webp",
+        "width": 848,
+        "height": 480,
+        "bytes": 99040
+      }
+    ]
+  },
+  {
+    "name": "concept-locating",
+    "variants": [
+      {
+        "file": "concept-locating-1280.webp",
+        "width": 1280,
+        "height": 800,
+        "bytes": 27438
+      },
+      {
+        "file": "concept-locating-1920.webp",
+        "width": 1920,
+        "height": 1200,
+        "bytes": 46070
+      }
+    ]
+  },
+  {
+    "name": "concept-bracket",
+    "variants": [
+      {
+        "file": "concept-bracket-1280.webp",
+        "width": 1280,
+        "height": 800,
+        "bytes": 30202
+      },
+      {
+        "file": "concept-bracket-1920.webp",
+        "width": 1920,
+        "height": 1200,
+        "bytes": 50954
+      }
+    ]
+  },
+  {
+    "name": "concept-calibration",
+    "variants": [
+      {
+        "file": "concept-calibration-1280.webp",
+        "width": 1280,
+        "height": 800,
+        "bytes": 30624
+      },
+      {
+        "file": "concept-calibration-1920.webp",
+        "width": 1920,
+        "height": 1200,
+        "bytes": 51806
+      }
+    ]
+  },
+  {
+    "name": "concept-safety",
+    "variants": [
+      {
+        "file": "concept-safety-1280.webp",
+        "width": 1280,
+        "height": 800,
+        "bytes": 62466
+      },
+      {
+        "file": "concept-safety-1920.webp",
+        "width": 1920,
+        "height": 1200,
+        "bytes": 121152
+      }
+    ]
+  },
+  {
+    "name": "concept-control-panel",
+    "variants": [
+      {
+        "file": "concept-control-panel-1280.webp",
+        "width": 1280,
+        "height": 800,
+        "bytes": 36562
+      },
+      {
+        "file": "concept-control-panel-1920.webp",
+        "width": 1920,
+        "height": 1200,
+        "bytes": 60766
+      }
+    ]
+  },
+  {
+    "name": "haptic-hardware-centred",
+    "variants": [
+      {
+        "file": "haptic-hardware-centred-640.webp",
+        "width": 640,
+        "height": 360,
+        "bytes": 24366
+      },
+      {
+        "file": "haptic-hardware-centred-1280.webp",
+        "width": 1280,
+        "height": 720,
+        "bytes": 56708
+      }
+    ]
+  },
+  {
+    "name": "concept-deburring-thumb",
+    "variants": [
+      {
+        "file": "concept-deburring-thumb-640.webp",
+        "width": 640,
+        "height": 427,
+        "bytes": 16054
+      },
+      {
+        "file": "concept-deburring-thumb-1280.webp",
+        "width": 1280,
+        "height": 853,
+        "bytes": 43542
+      }
+    ]
+  },
+  {
+    "name": "concept-finishing-thumb",
+    "variants": [
+      {
+        "file": "concept-finishing-thumb-640.webp",
+        "width": 640,
+        "height": 427,
+        "bytes": 18400
+      },
+      {
+        "file": "concept-finishing-thumb-1280.webp",
+        "width": 1280,
+        "height": 853,
+        "bytes": 48240
+      }
+    ]
+  },
+  {
+    "name": "concept-deburring",
+    "variants": [
+      {
+        "file": "concept-deburring-1280.webp",
+        "width": 1280,
+        "height": 800,
+        "bytes": 38878
+      },
+      {
+        "file": "concept-deburring-1920.webp",
+        "width": 1920,
+        "height": 1200,
+        "bytes": 70578
+      }
+    ]
+  },
+  {
+    "name": "concept-finishing",
+    "variants": [
+      {
+        "file": "concept-finishing-1280.webp",
+        "width": 1280,
+        "height": 800,
+        "bytes": 43728
+      },
+      {
+        "file": "concept-finishing-1920.webp",
+        "width": 1920,
+        "height": 1200,
+        "bytes": 77368
+      }
+    ]
+  },
+  {
+    "name": "concept-stereo",
+    "variants": [
+      {
+        "file": "concept-stereo-1280.webp",
+        "width": 1280,
+        "height": 800,
+        "bytes": 37318
+      },
+      {
+        "file": "concept-stereo-1920.webp",
+        "width": 1920,
+        "height": 1200,
+        "bytes": 68502
+      }
+    ]
+  }
+]

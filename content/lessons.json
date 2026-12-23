@@ -1,0 +1,464 @@
+{
+ "intro": "Real problems I hit as an engineer, the principles I used to solve them, and what I took away.",
+ "groups": [
+  {
+   "id": "robot-cell-fixturing",
+   "project": "robot-cell-fixturing",
+   "title": "Robotic deburring cell & workholding",
+   "short": "Deburring cell",
+   "context": "Relling Systems · Work term",
+   "period": "Fall 2026",
+   "lessons": [
+    {
+     "title": "The fixture body kept bending",
+     "image": "fixture-flex",
+     "problem": "Under clamp load, the first printed fixture bent at its base. Supporting it on both sides just moved the bending to the actuator mounting face.",
+     "change": "Used FEA to find where bending peaked, then added ribs at that face.",
+     "principles": [
+      "Beam bending",
+      "Second moment of area (I ∝ bh³)",
+      "FEA"
+     ],
+     "why": "Deflection falls as I rises, and I grows with the cube of section depth. Ribs add depth right where the moment peaks, which beats thickening the whole wall.",
+     "lesson": "Fix stiffness with geometry where the moment peaks, not with more material everywhere.",
+     "alt": "Diagram: a cantilevered wall bends at its base, a wall supported on both sides bows at its face, and a ribbed version stays flat"
+    },
+    {
+     "title": "The robot frame swayed after fast moves",
+     "image": "frame-bracing",
+     "problem": "With the robots on raised pedestals, the extrusion frame swayed and kept vibrating after quick moves. The simulation checked reach but not frame stiffness.",
+     "change": "Removed the pedestals, mounted both robots flat on the base beams, and added cross-bracing and gussets that carry the load straight down to the floor.",
+     "principles": [
+      "Load path",
+      "Overturning moment (M = F × h)",
+      "Natural frequency (fₙ = √(k/m) / 2π)",
+      "Joint stiffness"
+     ],
+     "why": "A lower mount shortens the lever arm of the robot’s reaction forces. Bracing and gussets stiffen the bolted joints, which are the frame’s weak springs. Higher stiffness raises the natural frequency, so vibration dies out faster and stays clear of the robot’s motion.",
+     "lesson": "A cell can pass a reach simulation and still shake. Check stiffness and vibration too.",
+     "alt": "Diagram: a robot on a tall pedestal sways and vibrates; mounted flat with cross-bracing and gussets, the load runs straight to the floor"
+    },
+    {
+     "title": "Clamp force was hard to set",
+     "image": "clamp-force",
+     "problem": "The first fixture used a motorized lead screw, so clamp force depended on motor torque and screw friction. It was hard to set and repeat.",
+     "change": "Switched to opposed pneumatic cylinders on an electronic pressure regulator, and measured pressure against force to build a calibration curve.",
+     "principles": [
+      "F = P × A",
+      "Self-centering opposed actuators",
+      "Calibration curve"
+     ],
+     "why": "Cylinder force is pressure times piston area, so the regulator sets force directly. Two opposed cylinders push equally, so every part centres itself.",
+     "lesson": "Choose the actuator whose output is the variable you actually need to control.",
+     "alt": "Diagram: a lead-screw clamp gives uncertain force; opposed pneumatic cylinders on a regulator give a set, equal force"
+    },
+    {
+     "title": "Printed parts were weak where they were loaded",
+     "image": "print-orientation",
+     "problem": "Some fixture parts were hard to print cleanly and were loaded across their layer lines, the weakest direction of a printed part.",
+     "change": "Reoriented and redesigned the parts so bending runs along the layers, and replaced overhangs with 45° chamfers that print without supports.",
+     "principles": [
+      "Anisotropy of printed parts",
+      "Self-supporting 45° overhangs",
+      "Design for manufacturing"
+     ],
+     "why": "Layers bond more weakly than the strands within them, so a part is strongest when the load runs along its layers. Overhangs of 45° or less build on the layer below, leaving no support scars.",
+     "lesson": "Pick the print orientation from the load direction, then shape the part to suit it.",
+     "alt": "Diagram: a bracket printed upright splits between layers; printed flat with a chamfer, the load runs along the layers"
+    },
+    {
+     "title": "More infill barely added stiffness",
+     "image": "slicer-walls",
+     "problem": "Raising infill on load-bearing prints added time and weight but little stiffness.",
+     "change": "Raised the wall (perimeter) count and top and bottom layers instead, and kept infill moderate.",
+     "principles": [
+      "Bending stress peaks at the surface",
+      "Section stiffness",
+      "Slicer settings"
+     ],
+     "why": "In bending, the material farthest from the centre carries most of the stress. Walls sit at the surface; infill sits near the centre, where it does little.",
+     "lesson": "Put material where the stress is, in the slicer as well as in CAD.",
+     "alt": "Diagram: a print section with thin walls and dense infill versus thick walls and lighter infill, with stress highest at the surface"
+    },
+    {
+     "title": "Screws stripped printed threads",
+     "image": "threaded-inserts",
+     "problem": "Screws driven straight into printed parts stripped or loosened after repeated assembly.",
+     "change": "Switched to heat-set brass inserts wherever a screw carries load or gets removed.",
+     "principles": [
+      "Thread shear area",
+      "Creep under preload",
+      "Material pairing"
+     ],
+     "why": "The knurled insert spreads the load over far more plastic than a thread does, and its metal threads don’t wear. Plastic slowly relaxes under bolt preload, so inserts also keep joints tight.",
+     "lesson": "Use metal where parts are fastened; let plastic carry load over large areas.",
+     "alt": "Diagram: a screw strips a printed thread; a knurled brass insert spreads the load into the plastic"
+    },
+    {
+     "title": "One material didn’t suit every part",
+     "image": "material-creep",
+     "problem": "FEA showed some fixture parts would carry constant clamp load in a wet process, conditions that common printing plastics handle poorly.",
+     "change": "Moved the highly loaded parts to metal and printed the rest in a plastic that absorbs little water.",
+     "principles": [
+      "Creep",
+      "Elastic modulus (E)",
+      "Moisture absorption"
+     ],
+     "why": "Aluminium is about 20 times stiffer than printed plastics and doesn’t creep at room temperature. Some plastics absorb water and lose stiffness; others barely change.",
+     "lesson": "Choose each part’s material from its load, how long it’s held, and its environment.",
+     "alt": "Diagram: a plastic part slowly deflects under constant load; a metal part for high loads stays put"
+    },
+    {
+     "title": "Guarding an open cell",
+     "image": "safety-corner",
+     "problem": "Guarding every open side of the cell would have needed several safety scanners and a complex safety circuit.",
+     "change": "Placed the cell in a room corner, fixture side to the walls, so fixed barriers cover two sides and one corner scanner covers the rest, wired through a dual-channel safety relay.",
+     "principles": [
+      "Hierarchy of controls",
+      "Safety distance",
+      "Dual-channel monitoring"
+     ],
+     "why": "Fixed guards are the most reliable control, so using the walls first shrinks what the scanner must watch. A scanner set at the right distance stops the robots before a person reaches them, and two channels mean one failed wire can’t hide a stop.",
+     "lesson": "Remove hazards with layout first; add sensing only for what’s left.",
+     "alt": "Diagram: an open cell needs several scanners; a cell in a corner needs fixed walls and one scanner"
+    },
+    {
+     "title": "The panel needed rework for UL 508A",
+     "image": "panel-branch",
+     "problem": "A readiness review found grounding, disconnect, wire-colour and branch-protection issues in the control-panel design.",
+     "change": "Reworked the design: protection sized to each branch circuit’s wire, a proper main disconnect, bonded grounding and standard wire colours.",
+     "principles": [
+      "Branch-circuit protection",
+      "Conductor ampacity",
+      "Equipment grounding"
+     ],
+     "why": "A breaker sized to its wire trips before the wire overheats. A low-resistance ground path makes fault current trip the breaker instead of energizing the enclosure.",
+     "lesson": "Design to the standard from the first sketch; its rules shape the whole layout.",
+     "alt": "Diagram: one breaker feeding thin wires with no bonded ground, versus a disconnect, per-branch breakers and a bonded ground bar"
+    }
+   ]
+  },
+  {
+   "id": "vision-guided-finishing",
+   "project": "vision-guided-finishing",
+   "title": "Vision-guided robotic edge finishing",
+   "short": "Edge finishing",
+   "context": "Relling Systems · Work term",
+   "period": "Fall 2026",
+   "lessons": [
+    {
+     "title": "Detected edges landed off target",
+     "image": "hand-eye",
+     "problem": "Edges found by the camera landed off target when the robot moved to them, and each calibration gave a slightly different result.",
+     "change": "Built a repeatable calibration method: a rigid camera mount, calibration poses spread across many tool angles, and a touch-off check at known points.",
+     "principles": [
+      "Hand-eye calibration (AX = XB)",
+      "Lever-arm error",
+      "Independent verification"
+     ],
+     "why": "The camera-to-robot transform is only well defined when poses vary in rotation, not just position. A small angle error grows with distance, so a stiff mount and spread poses cut it, and touch-offs prove it.",
+     "lesson": "Treat calibration as a measurement: make it repeatable, then check it independently.",
+     "alt": "Diagram: poses at one angle give an offset target; poses spread across many angles give a matched target"
+    }
+   ]
+  },
+  {
+   "id": "3d-vision-pick-place",
+   "project": "3d-vision-pick-place",
+   "title": "3D vision pick & place",
+   "short": "Bin picking",
+   "context": "A. Berger Precision · Co-op",
+   "period": "2024–2026",
+   "lessons": [
+    {
+     "title": "The pick cycle was too slow",
+     "image": "cycle-time",
+     "problem": "The bin-picking cycle took 21.3 s, much of it spent waiting between the robot, camera, pusher and machine.",
+     "change": "Overlapped image capture with robot motion, smoothed the approach path, and replaced fixed waits with handshake signals.",
+     "principles": [
+      "Critical path",
+      "Parallel operations",
+      "Event-driven handshakes"
+     ],
+     "why": "Cycle time is set by the longest chain of steps that must happen in order. Running vision during motion and triggering on signals instead of timers took steps off that chain.",
+     "lesson": "Map the whole sequence before speeding anything up; waiting is usually the biggest cost.",
+     "alt": "Diagram: a sequential timeline of robot, camera and machine steps versus an overlapped, shorter one",
+     "result": "21.3 s → 6.7 s"
+    },
+    {
+     "title": "Sunlight confused the 3D camera",
+     "image": "vision-lighting",
+     "problem": "Changing daylight caused mispicks, and recognition confidence sat around 60%.",
+     "change": "Retrained the detection model on labelled images from the cell’s own camera under real lighting, combined with the 3D point data.",
+     "principles": [
+      "Training-data coverage",
+      "Signal-to-noise ratio",
+      "2D and 3D sensor fusion"
+     ],
+     "why": "A model only handles conditions it has seen. Real-light training images covered that range, and the 3D data stays reliable when the 2D image washes out.",
+     "lesson": "Test vision in the real environment early; lighting is part of the design.",
+     "alt": "Diagram: sunlight on a bin gives 60% confidence; a model trained on images from the cell gives 90%",
+     "result": "60% → 90% confidence"
+    }
+   ]
+  },
+  {
+   "id": "magnetic-gripper-tooling",
+   "project": "magnetic-gripper-tooling",
+   "title": "Magnetic gripper tooling redesign",
+   "short": "Gripper tooling",
+   "context": "A. Berger Precision · Co-op",
+   "period": "2024–2026",
+   "lessons": [
+    {
+     "title": "Printed gripper tooling kept breaking",
+     "image": "gripper-corner",
+     "problem": "The printed magnetic gripper tooling broke after about two hours in production.",
+     "change": "Used FEA to find the stress peak and replaced the sharp inside corner with a lofted boss.",
+     "principles": [
+      "Stress concentration",
+      "Fillets and lofted transitions",
+      "FEA"
+     ],
+     "why": "Stress spikes at sharp inside corners. A gradual transition spreads the load over more material and removes the peak.",
+     "lesson": "Look at where a part breaks; the shape there matters more than its overall size.",
+     "alt": "Diagram: stress concentrates at a sharp corner; a lofted transition spreads it",
+     "result": "No failures in later testing"
+    },
+    {
+     "title": "Holding force depended on the air gap",
+     "image": "magnet-gap",
+     "problem": "The magnet’s holding force was very sensitive to its stand-off from the part.",
+     "change": "Iterated the stand-off and fixed it with a rigid, accurately located seat.",
+     "principles": [
+      "Magnetic force vs. air gap",
+      "Sensitivity analysis",
+      "Tolerance stack-up"
+     ],
+     "why": "Holding force falls steeply as the air gap grows, so a fraction of a millimetre matters. A rigid seat holds the gap, and with it the force.",
+     "lesson": "Find the variable the output is most sensitive to, and control it tightly.",
+     "alt": "Diagram: force drops steeply with air gap, so a loose gap gives a wide force spread and a fixed gap gives a narrow one"
+    },
+    {
+     "title": "The first material was too brittle",
+     "image": "material-toughness",
+     "problem": "The original print material was stiff but brittle, so repeated loading cracked it.",
+     "change": "Changed to a tougher material and made the geometry support-free, so no rough support scars were left.",
+     "principles": [
+      "Toughness vs. stiffness",
+      "Fatigue crack initiation",
+      "Support-free geometry"
+     ],
+     "why": "A brittle plastic cracks before it yields; a tougher one absorbs energy by deforming slightly. Rough support scars are where fatigue cracks start, so removing them adds life.",
+     "lesson": "Choose materials for the type of load: stiffness for static loads, toughness for shocks and cycles.",
+     "alt": "Diagram: a brittle material breaks early; a tough material absorbs more energy before failing"
+    }
+   ]
+  },
+  {
+   "id": "ai-vision-inspection",
+   "project": "ai-vision-inspection",
+   "title": "AI vision inspection cell",
+   "short": "AI inspection",
+   "context": "A. Berger Precision · Co-op",
+   "period": "2024–2026",
+   "lessons": [
+    {
+     "title": "Good parts were rejected",
+     "image": "inspection-threshold",
+     "problem": "The defect model flagged good parts when they weren’t presented to the camera the same way each time.",
+     "change": "Made part presentation consistent with the robot and gantry, then set the pass/fail threshold from labelled test results.",
+     "principles": [
+      "Reduce input variation",
+      "Confusion matrix",
+      "Threshold trade-off"
+     ],
+     "why": "Consistent pose and lighting shrink the variation the model must ignore. Then one threshold separates defects from good parts without trading escapes for false rejects.",
+     "lesson": "Fix the physical setup before tuning the model.",
+     "alt": "Diagram: wide, overlapping score distributions cause false rejects; consistent presentation narrows and separates them"
+    }
+   ]
+  },
+  {
+   "id": "industrial-robot-cell-optimization",
+   "project": "industrial-robot-cell-optimization",
+   "title": "Industrial robot cell optimization",
+   "short": "Robot cells",
+   "context": "A. Berger Precision · Co-op",
+   "period": "2025",
+   "lessons": [
+    {
+     "title": "Picks drifted when the tool rotated",
+     "image": "tcp",
+     "problem": "Picks were accurate at one tool angle and off at others.",
+     "change": "Re-taught the tool centre point (TCP) with a multi-point method and checked picks at several orientations.",
+     "principles": [
+      "Tool centre point",
+      "Rotation about the wrong pivot"
+     ],
+     "why": "With a wrong TCP, rotating the tool swings the real tip around the wrong pivot, so the error changes with angle. With the right TCP, the tip stays put as the tool rotates.",
+     "lesson": "When error depends on orientation, check the TCP before the program.",
+     "alt": "Diagram: a wrong TCP makes the tool tip swing as it rotates; the correct TCP keeps the tip on one point"
+    }
+   ]
+  },
+  {
+   "id": "production-traceability-printer",
+   "project": "production-traceability-printer",
+   "title": "Production traceability printer",
+   "short": "Printer mount",
+   "context": "Armacell Canada · Co-op",
+   "period": "2024",
+   "lessons": [
+    {
+     "title": "The printer had to fit a tight gap",
+     "image": "printer-mount",
+     "problem": "The inkjet head had to sit close to moving blocks, clear the line, and still allow cartridge changes.",
+     "change": "Designed an adjustable mount with one slotted adjustment per axis, and left a clear path for cartridge access.",
+     "principles": [
+      "Independent adjustment axes",
+      "Design for maintenance",
+      "Clearance checks"
+     ],
+     "why": "Each slot frees one direction, so alignment can be set without disturbing the others. Planning service access in CAD meant cartridges change without unmounting the printer.",
+     "lesson": "Design for setup and service, not just the running position.",
+     "alt": "Diagram: a fixed mount blocks the cartridge and can’t be aligned; an adjustable mount has a slot per axis and clear access"
+    },
+    {
+     "title": "Operators couldn’t see the prints",
+     "image": "printer-visibility",
+     "problem": "After the blocks flipped, the printed traceability data faced away from operators.",
+     "change": "Added an angled mirror and a light so each print can be checked in place.",
+     "principles": [
+      "Law of reflection",
+      "Contrast and lighting",
+      "Human factors"
+     ],
+     "why": "A mirror at the right angle turns the line of sight onto the hidden face without moving the product, and the light adds contrast so a bad print stands out.",
+     "lesson": "If people need to check something, design how they’ll see it.",
+     "alt": "Diagram: a print hidden on a flipped block, made visible with a mirror and a light"
+    }
+   ]
+  },
+  {
+   "id": "precisionmotion",
+   "project": "precisionmotion",
+   "title": "PrecisionMOTION robotic hand",
+   "short": "Robotic hand",
+   "context": "Personal project",
+   "period": "2024",
+   "lessons": [
+    {
+     "title": "The fingers jittered",
+     "image": "sensor-filter",
+     "problem": "Raw flex-sensor readings were noisy and varied between users, so the servo fingers twitched and didn’t reach full range.",
+     "change": "Calibrated each user’s open and closed readings, mapped them to the servo range, and smoothed the signal with a moving average and a small deadband.",
+     "principles": [
+      "Signal conditioning",
+      "Low-pass filtering",
+      "Deadband"
+     ],
+     "why": "Calibration maps each hand to the full range. Averaging removes fast noise, and the deadband ignores tiny changes, so the servos only move on real finger motion.",
+     "lesson": "Condition sensor signals before they drive actuators.",
+     "alt": "Diagram: a noisy raw signal makes the finger twitch; a filtered signal with a deadband gives smooth motion"
+    }
+   ]
+  },
+  {
+   "id": "tron-haptics",
+   "project": "tron-haptics",
+   "title": "TRON haptic glove",
+   "short": "Haptic glove",
+   "context": "Personal project",
+   "period": "2025",
+   "lessons": [
+    {
+     "title": "Tendon friction swamped the feel",
+     "image": "tendon-friction",
+     "problem": "Friction in the tendon routing added resistance that wasn’t commanded and made the feel inconsistent.",
+     "change": "Rerouted the tendons with fewer, gentler bends through low-friction guides.",
+     "principles": [
+      "Capstan equation (T₂ = T₁ e^(μθ))",
+      "Bend radius",
+      "Transmission losses"
+     ],
+     "why": "Friction on a cable grows exponentially with the total wrap angle. Fewer bends and lower-friction guides cut that loss, so the finger feels the motor’s tension, not the routing.",
+     "lesson": "Model the losses in the transmission, not just the actuator.",
+     "alt": "Diagram: tendon tension drops through many sharp bends; a smooth route keeps it"
+    }
+   ]
+  },
+  {
+   "id": "autolathe",
+   "project": "autolathe",
+   "title": "AUTOlathe",
+   "short": "AUTOlathe",
+   "context": "Personal project",
+   "period": "2023",
+   "lessons": [
+    {
+     "title": "The first cuts tore the foam",
+     "image": "lathe-cut",
+     "problem": "Early cuts tore the foam instead of cutting it cleanly.",
+     "change": "Iterated the cutter mount over three versions to make it stiffer, comparing test cuts side by side.",
+     "principles": [
+      "Tool stiffness",
+      "Chatter",
+      "Iterative testing"
+     ],
+     "why": "A tool that deflects or vibrates tears soft material instead of shearing it. A stiffer mount kept the edge on its path.",
+     "lesson": "Rigid tooling matters as much as the motion program.",
+     "alt": "Diagram: a flexible tool mount chatters and tears the cut; a rigid mount cuts cleanly"
+    }
+   ]
+  },
+  {
+   "id": "arduino-sensor-system",
+   "project": "arduino-sensor-system",
+   "title": "Arduino smart garage door",
+   "short": "Garage door",
+   "context": "Personal project",
+   "period": "2026",
+   "lessons": [
+    {
+     "title": "Noisy readings could trigger the door",
+     "image": "ultrasonic-debounce",
+     "problem": "A single stray ultrasonic reading could open the door.",
+     "change": "Required several in-range readings in a row before opening, and used separate open and clear thresholds.",
+     "principles": [
+      "Debouncing",
+      "Hysteresis",
+      "State machine"
+     ],
+     "why": "Requiring a stable reading rejects one-off echoes. Two thresholds stop the door flickering when a car sits right at the limit.",
+     "lesson": "Never act on one sensor sample; require agreement over time.",
+     "alt": "Diagram: spikes cross a single threshold and toggle the door; a stable count and two thresholds give one clean change"
+    }
+   ]
+  },
+  {
+   "id": "handwritten-digit-recognition",
+   "project": "handwritten-digit-recognition",
+   "title": "Handwritten digit recognition app",
+   "short": "Digit app",
+   "context": "Personal project",
+   "period": "2026",
+   "lessons": [
+    {
+     "title": "Drawn digits were misread",
+     "image": "digit-preprocess",
+     "problem": "The model scored well on its test set but misread digits drawn in the app.",
+     "change": "Made app input match the training data: grayscale, invert, crop and centre the digit, resize to 28×28, normalize.",
+     "principles": [
+      "Distribution shift",
+      "Preprocessing",
+      "Normalization"
+     ],
+     "why": "A model expects inputs like its training set. The training digits are centred, light on dark and normalized, so transforming drawings the same way removed the mismatch.",
+     "lesson": "Make real inputs look like the training data before blaming the model.",
+     "alt": "Diagram: an off-centre dark-on-light drawing is misread; after inverting, cropping, centring and resizing, it is read correctly"
+    }
+   ]
+  }
+ ]
+}

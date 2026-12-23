@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.connorsequeira.com/sitemap.xml
