@@ -199,6 +199,19 @@
      "lesson": "Test vision in the real environment early; lighting is part of the design.",
      "alt": "Diagram: sunlight on a bin gives 60% confidence; a model trained on images from the cell gives 90%",
      "result": "60% → 90% confidence"
+    },
+    {
+     "title": "Picks drifted when the tool rotated",
+     "image": "tcp",
+     "problem": "Picks were accurate at one tool angle and off at others.",
+     "change": "Re-taught the tool centre point (TCP) with a multi-point method and checked picks at several orientations.",
+     "principles": [
+      "Tool centre point",
+      "Rotation about the wrong pivot"
+     ],
+     "why": "With a wrong TCP, rotating the tool swings the real tip around the wrong pivot, so the error changes with angle. With the right TCP, the tip stays put as the tool rotates.",
+     "lesson": "When error depends on orientation, check the TCP before the program.",
+     "alt": "Diagram: a wrong TCP makes the tool tip swing as it rotates; the correct TCP keeps the tip on one point"
     }
    ]
   },
@@ -276,29 +289,6 @@
      "why": "Consistent pose and lighting shrink the variation the model must ignore. Then one threshold separates defects from good parts without trading escapes for false rejects.",
      "lesson": "Fix the physical setup before tuning the model.",
      "alt": "Diagram: wide, overlapping score distributions cause false rejects; consistent presentation narrows and separates them"
-    }
-   ]
-  },
-  {
-   "id": "industrial-robot-cell-optimization",
-   "project": "industrial-robot-cell-optimization",
-   "title": "Industrial robot cell optimization",
-   "short": "Robot cells",
-   "context": "A. Berger Precision · Co-op",
-   "period": "2025",
-   "lessons": [
-    {
-     "title": "Picks drifted when the tool rotated",
-     "image": "tcp",
-     "problem": "Picks were accurate at one tool angle and off at others.",
-     "change": "Re-taught the tool centre point (TCP) with a multi-point method and checked picks at several orientations.",
-     "principles": [
-      "Tool centre point",
-      "Rotation about the wrong pivot"
-     ],
-     "why": "With a wrong TCP, rotating the tool swings the real tip around the wrong pivot, so the error changes with angle. With the right TCP, the tip stays put as the tool rotates.",
-     "lesson": "When error depends on orientation, check the TCP before the program.",
-     "alt": "Diagram: a wrong TCP makes the tool tip swing as it rotates; the correct TCP keeps the tip on one point"
     }
    ]
   },

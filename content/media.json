@@ -85,23 +85,6 @@
     ]
   },
   {
-    "name": "industrial-cell",
-    "variants": [
-      {
-        "file": "industrial-cell-640.webp",
-        "width": 640,
-        "height": 480,
-        "bytes": 48644
-      },
-      {
-        "file": "industrial-cell-1280.webp",
-        "width": 1280,
-        "height": 960,
-        "bytes": 124378
-      }
-    ]
-  },
-  {
     "name": "autolathe",
     "variants": [
       {

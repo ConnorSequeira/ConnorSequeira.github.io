@@ -81,27 +81,6 @@
     "results": "Completed a working machine learning demo that predicts single handwritten digits and displays the model confidence scores along with the processed 28x28 image the model receives."
   },
   {
-    "id": "industrial-robot-cell-optimization",
-    "name": "Industrial Robot Cell Optimization",
-    "date": "2025",
-    "sortDate": 2025,
-    "category": "Automation",
-    "status": "Completed",
-    "skills": [
-      "Robot Programming",
-      "UR5e",
-      "FANUC CRX",
-      "Mech-Mind",
-      "3D Vision"
-    ],
-    "image": "images/industrial-robot-cell.png",
-    "summary": "Automation work involving robot logic, motion tuning, troubleshooting, and 3D vision integration in manufacturing cells.",
-    "problem": "Industrial robot cells need reliable motion, accurate pick/place behavior, and clear troubleshooting workflows to reduce downtime.",
-    "built": "I worked on robot program flow, TCP and pick/place adjustments, motion tuning, vision-system troubleshooting, and practical improvements around production robot cells.",
-    "role": "My role focused on diagnosing issues, improving logic flow, supporting robot programming changes, and helping connect operator feedback to technical fixes.",
-    "results": "Strengthened my ability to work with real automation systems, troubleshoot under production constraints, and communicate technical changes clearly."
-  },
-  {
     "id": "gestura",
     "name": "Gestura",
     "date": "Planned",

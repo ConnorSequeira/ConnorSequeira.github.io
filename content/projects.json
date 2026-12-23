@@ -69,7 +69,6 @@
     },
     "legacy": "3DVIS",
     "related": [
-      "industrial-robot-cell-optimization",
       "ai-vision-inspection"
     ]
   },
@@ -752,57 +751,6 @@
       }
     ],
     "related": []
-  },
-  {
-    "id": "industrial-robot-cell-optimization",
-    "title": "Industrial Robot Cell Optimization",
-    "short": "Automation work involving robot logic, motion tuning, troubleshooting, and 3D vision integration in manufacturing cells.",
-    "category": "Automation",
-    "period": "2025",
-    "sortDate": 2025,
-    "context": "Automation experience",
-    "stage": "Completed",
-    "image": "industrial-cell",
-    "originalImage": "images/industrial-robot-cell.png",
-    "alt": "Industrial Robot Cell Optimization original portfolio visual",
-    "caption": "Project visual from the original portfolio.",
-    "skills": [
-      "Robot Programming",
-      "UR5e",
-      "FANUC CRX",
-      "Mech-Mind",
-      "3D Vision"
-    ],
-    "intro": "Automation work involving robot logic, motion tuning, troubleshooting, and 3D vision integration in manufacturing cells.",
-    "challenge": "Industrial robot cells need reliable motion, accurate pick/place behavior, and clear troubleshooting workflows to reduce downtime.",
-    "built": "I worked on robot program flow, TCP and pick/place adjustments, motion tuning, vision-system troubleshooting, and practical improvements around production robot cells.",
-    "role": "My role focused on diagnosing issues, improving logic flow, supporting robot programming changes, and helping connect operator feedback to technical fixes.",
-    "result": "Strengthened my ability to work with real automation systems, troubleshoot under production constraints, and communicate technical changes clearly.",
-    "repo": null,
-    "originalGallery": [],
-    "currentWork": false,
-    "displayPeriod": "2025",
-    "impact": "Industrial automation experience overview",
-    "related": [
-      "3d-vision-pick-place",
-      "ai-vision-inspection",
-      "magnetic-gripper-tooling"
-    ],
-    "skillUse": [
-      {
-        "skill": "Robot programming",
-        "application": "Adjusted program flow, TCP settings and pick/place behaviour."
-      },
-      {
-        "skill": "Vision troubleshooting",
-        "application": "Worked on Mech-Mind recognition and robot-camera coordination."
-      },
-      {
-        "skill": "Production support",
-        "application": "Communicated changes and debugged behaviour under real manufacturing constraints."
-      }
-    ],
-    "focus": "50% 85%"
   },
   {
     "id": "ros2-object-tracker",
